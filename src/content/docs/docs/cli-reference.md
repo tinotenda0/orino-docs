@@ -60,8 +60,8 @@ What gets created, by framework:
 
 | Framework | robots | sitemap | llms.txt |
 |-----------|--------|---------|----------|
-| Next.js (App Router) | `app/robots.ts` | `app/sitemap.ts` | — |
-| Next.js (Pages Router) | `public/robots.txt` | `public/sitemap.xml` | — |
+| Next.js (App Router) | `app/robots.ts` | `app/sitemap.ts` | `public/llms.txt` |
+| Next.js (Pages Router) | `public/robots.txt` | `public/sitemap.xml` | `public/llms.txt` |
 | Astro | `public/robots.txt` | `public/sitemap.xml` | `public/llms.txt` |
 | Nuxt | `public/robots.txt` | `public/sitemap.xml` | `public/llms.txt` |
 | SvelteKit | `static/robots.txt` | `static/sitemap.xml` | `static/llms.txt` |
