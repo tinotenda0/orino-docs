@@ -1,6 +1,6 @@
 ---
 title: hreflang return link missing
-description: hreflang links must be reciprocal — if A points to B, B must point back to A.
+description: "hreflang links must be reciprocal: if A points to B, B must point back to A."
 sidebar:
   badge:
     text: Warning
