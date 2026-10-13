@@ -19,7 +19,7 @@ No `@astrojs/sitemap` integration, no sitemap endpoint in `src/pages/`, and no s
 npx astro add sitemap
 ```
 
-That command installs the package and adds it to `astro.config.ts`. You must also set `site` in the config — the integration cannot generate absolute URLs without it.
+That command installs the package and adds it to `astro.config.ts`. You must also set `site` in the config; the integration cannot generate absolute URLs without it.
 
 ```ts
 // astro.config.ts

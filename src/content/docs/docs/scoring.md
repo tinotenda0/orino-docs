@@ -29,7 +29,7 @@ An audit runs 14 active critical checks and 22 active warning checks. Two critic
 :::note
 Skipped checks are excluded from scoring entirely. They are removed from both `pointsPossible` and `pointsLost`. A skipped performance check (because no PSI key is set) neither helps nor hurts your score.
 
-Orino only ever marks a check as passed when it actually verified the condition. Checks that cannot be verified in the current mode — for example, cross-page title uniqueness when only the homepage was fetched, or Article schema on blog posts Orino did not crawl — are reported as skipped, never as passed. Passing [`--pages`](/docs/cli-reference#multi-page-auditing) fetches a sample of pages and turns several of these skipped checks into real ones.
+Orino only ever marks a check as passed when it actually verified the condition. Checks that cannot be verified in the current mode (for example, cross-page title uniqueness when only the homepage was fetched, or Article schema on blog posts Orino did not crawl) are reported as skipped, never as passed. Passing [`--pages`](/docs/cli-reference#multi-page-auditing) fetches a sample of pages and turns several of these skipped checks into real ones.
 :::
 
 ## Score bands
@@ -63,7 +63,7 @@ Examples from the check library:
 
 Examples from the check library:
 
-- A client component used as a page file (`'use client'` in a Next.js App Router `page.tsx` — no metadata export, effect-fetched content invisible to crawlers)
+- A client component used as a page file (`'use client'` in a Next.js App Router `page.tsx`, no metadata export, effect-fetched content invisible to crawlers)
 - Thin content (below 300 words of visible text on the page)
 - Generic anchor text such as "click here" or "read more"
 - Images without explicit width and height attributes
@@ -71,6 +71,6 @@ Examples from the check library:
 
 ## Score is not the whole picture
 
-The Orino score measures technical SEO health, not search ranking. Two sites with identical scores can have very different rankings in practice, depending on content quality, backlinks, topical authority, and competition — none of which Orino measures.
+The Orino score measures technical SEO health, not search ranking. Two sites with identical scores can have very different rankings in practice, depending on content quality, backlinks, topical authority, and competition, none of which Orino measures.
 
 Use the score to track technical health over time and to prioritise fix work. It is a reliable signal for what is broken or missing. It is not a predictor of where you will rank.

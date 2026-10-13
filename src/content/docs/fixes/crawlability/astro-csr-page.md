@@ -13,11 +13,11 @@ An Astro page where all meaningful content is inside a `client:only` component s
 
 ## How to fix it
 
-The correct fix is to add server-rendered content alongside the client component. Astro renders its own template on the server — the problem is when the template contains nothing but `client:only` components.
+The correct fix is to add server-rendered content alongside the client component. Astro renders its own template on the server; the problem is when the template contains nothing but `client:only` components.
 
 ```astro
 ---
-// src/pages/dashboard.astro — before
+// src/pages/dashboard.astro, before
 import Chart from '../components/Chart.jsx'
 ---
 
@@ -30,7 +30,7 @@ import Chart from '../components/Chart.jsx'
 
 ```astro
 ---
-// src/pages/dashboard.astro — after
+// src/pages/dashboard.astro, after
 import Chart from '../components/Chart.jsx'
 ---
 

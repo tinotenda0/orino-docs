@@ -36,7 +36,7 @@ Create `sitemap.xml` in your root directory, listing every public page.
 </urlset>
 ```
 
-Use absolute URLs. If your server normalises URLs to a trailing slash, include the trailing slash in each `<loc>`. Every `<loc>` must match the canonical form of the URL — the same URL you would use as a canonical tag.
+Use absolute URLs. If your server normalises URLs to a trailing slash, include the trailing slash in each `<loc>`. Every `<loc>` must match the canonical form of the URL, the same URL you would use as a canonical tag.
 
 Once the sitemap is in place, reference it from `robots.txt`.
 

@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-A dynamic Nuxt page (`pages/blog/[slug].vue`) without `useAsyncData()` or `useFetch()` fetches its data on the client only. Googlebot and AI crawlers receive the page template with no content — no title, no body text, nothing to index.
+A dynamic Nuxt page (`pages/blog/[slug].vue`) without `useAsyncData()` or `useFetch()` fetches its data on the client only. Googlebot and AI crawlers receive the page template with no content, no title, no body text, nothing to index.
 
 ## How to fix it
 

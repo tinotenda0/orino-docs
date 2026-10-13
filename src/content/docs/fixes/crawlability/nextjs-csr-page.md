@@ -11,7 +11,7 @@ sidebar:
 
 `page.tsx` has `'use client'` at the top level. Client components are still server-rendered on the initial request, but using one as a route file costs you two things that matter for SEO:
 
-1. **No metadata.** Client components cannot export `metadata` or `generateMetadata` — Next.js throws if they try. The page falls back to whatever the nearest layout provides, so every route under it shares the same generic title and description.
+1. **No metadata.** Client components cannot export `metadata` or `generateMetadata`; Next.js throws if they try. The page falls back to whatever the nearest layout provides, so every route under it shares the same generic title and description.
 2. **Content fetched in effects is invisible.** Any data loaded with `useEffect`/`useSWR`/client-side fetching is not in the initial HTML. Crawlers and AI systems that read the raw response never see it.
 
 ## How to fix it
@@ -30,7 +30,7 @@ export function Counter() {
 ```
 
 ```tsx
-// app/blog/[slug]/page.tsx  — no 'use client' here
+// app/blog/[slug]/page.tsx , no 'use client' here
 import { Counter } from './Counter'
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {

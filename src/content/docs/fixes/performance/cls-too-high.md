@@ -9,13 +9,13 @@ sidebar:
 
 ## What this means
 
-CLS (Cumulative Layout Shift) measures how much the page layout moves unexpectedly while loading. Google's passing threshold is 0.1. Above that, users see content jump — buttons shift away before they can tap them, text they were reading moves mid-sentence. Google uses CLS as a ranking signal and it directly affects user experience on mobile.
+CLS (Cumulative Layout Shift) measures how much the page layout moves unexpectedly while loading. Google's passing threshold is 0.1. Above that, users see content jump, buttons shift away before they can tap them, text they were reading moves mid-sentence. Google uses CLS as a ranking signal and it directly affects user experience on mobile.
 
 This score comes from PageSpeed Insights, measured on mobile conditions.
 
 ## How to fix it
 
-The most common cause is images without explicit `width` and `height` attributes. Without them, the browser cannot reserve space before the image loads and surrounding content shifts down when the image arrives. Fix that first — see [images missing explicit dimensions](./image-missing-dimensions) for the steps.
+The most common cause is images without explicit `width` and `height` attributes. Without them, the browser cannot reserve space before the image loads and surrounding content shifts down when the image arrives. Fix that first, see [images missing explicit dimensions](./image-missing-dimensions) for the steps.
 
 Other causes, in order of frequency:
 
@@ -37,7 +37,7 @@ Cookie banners, chat widgets, and notifications that appear after the initial re
 
 **Animations targeting layout properties**
 
-Animating `top`, `left`, `width`, or `height` triggers layout recalculation and contributes to CLS. Use `transform: translate()` or `opacity` instead — they run on the compositor and do not affect layout.
+Animating `top`, `left`, `width`, or `height` triggers layout recalculation and contributes to CLS. Use `transform: translate()` or `opacity` instead; they run on the compositor and do not affect layout.
 
 :::caution
 Ad units are a common source of unexpected CLS. Ads often load with different heights on each request. Set a fixed `min-height` on the ad container to match your largest expected ad size.

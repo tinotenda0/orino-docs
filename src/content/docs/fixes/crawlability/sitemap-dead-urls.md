@@ -37,7 +37,7 @@ Edit `sitemap.xml` and delete the `<url>` block for the removed page:
 
 If your sitemap is generated automatically, fix the data source so it only includes live pages.
 
-**Next.js App Router** — ensure `app/sitemap.ts` only returns published, live content:
+**Next.js App Router**, ensure `app/sitemap.ts` only returns published, live content:
 
 ```ts
 // app/sitemap.ts
@@ -52,9 +52,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 }
 ```
 
-**SvelteKit** — update the data source in your `src/routes/sitemap.xml/+server.ts` endpoint to filter out unpublished or deleted content.
+**SvelteKit**: update the data source in your `src/routes/sitemap.xml/+server.ts` endpoint to filter out unpublished or deleted content.
 
-**Nuxt with `@nuxtjs/sitemap`** — update the data source referenced in your sitemap configuration so deleted pages are no longer included.
+**Nuxt with `@nuxtjs/sitemap`**: update the data source referenced in your sitemap configuration so deleted pages are no longer included.
 
 :::tip
 Run `orino audit` as part of your deployment pipeline. Catching dead sitemap URLs before they go live is much cheaper than waiting for Google to report them.

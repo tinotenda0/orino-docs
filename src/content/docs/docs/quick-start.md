@@ -62,11 +62,11 @@ All interactive prompts are disabled when `CI` is set, when `--json` is passed, 
 
 Results are split into four sections.
 
-**Critical issues** are flagged in red. Each one deducts 10 points from your score. By default a single failed critical sets the process exit code to 1, which fails CI builds — the [`--fail-on`](/docs/cli-reference#exit-codes) flag lets you change that threshold. Fix these before addressing anything else.
+**Critical issues** are flagged in red. Each one deducts 10 points from your score. By default a single failed critical sets the process exit code to 1, which fails CI builds, the [`--fail-on`](/docs/cli-reference#exit-codes) flag lets you change that threshold. Fix these before addressing anything else.
 
 **Warnings** are flagged in yellow. Each failed warning deducts 3 points. They reduce ranking and GEO visibility but do not block crawlers or indexing.
 
-**Info suggestions** are flagged in cyan and do not affect the score — things like a missing title template or PageSpeed improvement opportunities reported by Lighthouse.
+**Info suggestions** are flagged in cyan and do not affect the score, things like a missing title template or PageSpeed improvement opportunities reported by Lighthouse.
 
 **Passed checks** are listed in green. Orino shows the first five and summarises the rest with a count.
 
@@ -94,7 +94,7 @@ Add that line to your shell profile (`~/.zshrc` or `~/.bashrc`) to persist it ac
 
 ## Audit more than the homepage
 
-By default Orino audits the homepage. Pass `--pages` to sample additional pages from your sitemap and run the full URL check suite on each — including cross-page checks like duplicate titles that a single page cannot reveal.
+By default Orino audits the homepage. Pass `--pages` to sample additional pages from your sitemap and run the full URL check suite on each, including cross-page checks like duplicate titles that a single page cannot reveal.
 
 ```bash
 npx orino-cli audit --url https://yoursite.com --pages 25

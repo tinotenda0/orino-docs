@@ -80,7 +80,7 @@ Re-run the audit from your project directory:
 npx orino-cli audit
 ```
 
-The "Raw `<img>` tags" check should pass. In the browser, inspect the rendered image — it should have a `/_next/image?url=...` src, confirming Next.js is serving an optimised version.
+The "Raw `<img>` tags" check should pass. In the browser, inspect the rendered image; it should have a `/_next/image?url=...` src, confirming Next.js is serving an optimised version.
 
 ## Related fixes
 

@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Your `robots.txt` blocks `OAI-SearchBot` with `Disallow: /`. OAI-SearchBot is ChatGPT's real-time web search crawler — the bot that powers citations when a user asks ChatGPT something with web search enabled. Blocking it means your site cannot appear in those answers, regardless of how relevant your content is.
+Your `robots.txt` blocks `OAI-SearchBot` with `Disallow: /`. OAI-SearchBot is ChatGPT's real-time web search crawler, the bot that powers citations when a user asks ChatGPT something with web search enabled. Blocking it means your site cannot appear in those answers, regardless of how relevant your content is.
 
 This is distinct from GPTBot, which crawls for training data. You can block GPTBot (to opt out of training) while keeping OAI-SearchBot allowed for real-time citations. Blocking OAI-SearchBot removes you from live ChatGPT results entirely.
 

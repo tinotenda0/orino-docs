@@ -11,7 +11,7 @@ sidebar:
 
 This page calls `definePageMeta({ ssr: false })`, which turns off server-side rendering for the route. Nuxt renders it entirely in the browser instead.
 
-Nuxt is a universal (SSR) framework by default: the server renders the full HTML on the first request, so crawlers and AI systems get real content. With `ssr: false`, the server sends an almost-empty shell and the page only fills in once JavaScript runs. Googlebot can execute JavaScript, but it does so on a delayed second pass and not reliably — and most AI crawlers (GPTBot, ClaudeBot, PerplexityBot) do not run JavaScript at all. To them the page looks blank.
+Nuxt is a universal (SSR) framework by default: the server renders the full HTML on the first request, so crawlers and AI systems get real content. With `ssr: false`, the server sends an almost-empty shell and the page only fills in once JavaScript runs. Googlebot can execute JavaScript, but it does so on a delayed second pass and not reliably, and most AI crawlers (GPTBot, ClaudeBot, PerplexityBot) do not run JavaScript at all. To them the page looks blank.
 
 ## How to fix it
 
@@ -20,7 +20,7 @@ In almost all cases the fix is to remove the `ssr: false` flag so the page rende
 ```vue
 <!-- pages/dashboard.vue -->
 <script setup>
-// Remove this — it disables SSR for the whole route:
+// Remove this: it disables SSR for the whole route:
 // definePageMeta({ ssr: false })
 </script>
 
@@ -60,7 +60,7 @@ export default defineNuxtConfig({
   routeRules: {
     '/': { prerender: true },        // static, fully rendered
     '/blog/**': { swr: 3600 },       // server-rendered, cached
-    '/app/**': { ssr: false },       // private dashboard — fine to be client-only
+    '/app/**': { ssr: false },       // private dashboard, fine to be client-only
   },
 })
 ```

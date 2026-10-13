@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Your page's heading structure jumps a level — for example, H2 directly to H4 with no H3 between them. Google uses headings to build a model of how a page's topics relate to each other. Gaps in that sequence make sections harder to attribute to the right subtopic.
+Your page's heading structure jumps a level, for example, H2 directly to H4 with no H3 between them. Google uses headings to build a model of how a page's topics relate to each other. Gaps in that sequence make sections harder to attribute to the right subtopic.
 
 Broken heading hierarchies also fail WCAG 1.3.1. Screen reader users who navigate by headings will hit a gap in the outline and may miss content entirely.
 
@@ -17,7 +17,7 @@ Broken heading hierarchies also fail WCAG 1.3.1. Screen reader users who navigat
 
 Work through your headings in order and ensure each level steps down by exactly one. The rule is: if the previous heading is H2, the next heading can be H2 or H3, but not H4.
 
-**Broken — jumps from H2 to H4:**
+**Broken: jumps from H2 to H4:**
 ```html
 <h2>Our Services</h2>
 <h4>Consulting</h4>

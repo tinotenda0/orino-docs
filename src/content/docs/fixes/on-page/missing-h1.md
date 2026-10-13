@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-The page has no `<h1>` tag. Google uses the H1 as the primary topic signal for a page — without it, the page has no declared subject, which makes it harder to rank for any keyword and harder for AI search engines to determine what the page should be cited for.
+The page has no `<h1>` tag. Google uses the H1 as the primary topic signal for a page; without it, the page has no declared subject, which makes it harder to rank for any keyword and harder for AI search engines to determine what the page should be cited for.
 
 Every page, including the homepage, needs exactly one H1.
 
@@ -92,7 +92,7 @@ export default function HomePage() {
 ```
 
 :::caution
-The check reads your live rendered page, not source files. If your framework renders an H1 conditionally — behind a feature flag, inside a `<Suspense>` boundary, or via client-side hydration — confirm it is present in the actual HTML before declaring the fix done.
+The check reads your live rendered page, not source files. If your framework renders an H1 conditionally (behind a feature flag, inside a `<Suspense>` boundary, or via client-side hydration) confirm it is present in the actual HTML before declaring the fix done.
 :::
 
 ## Verify the fix

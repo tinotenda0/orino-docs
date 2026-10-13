@@ -26,7 +26,7 @@ export default defineNuxtConfig({
 })
 ```
 
-Replace raw `<img>` tags with `<NuxtImg>`. The component is globally available after registering the module — no import needed.
+Replace raw `<img>` tags with `<NuxtImg>`. The component is globally available after registering the module; no import needed.
 
 ```vue
 <!-- before -->

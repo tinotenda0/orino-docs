@@ -22,7 +22,7 @@ Find where `noindex` is being set and remove it.
 Search `app/layout.tsx` and any `page.tsx` files for a robots metadata field:
 
 ```tsx
-// app/layout.tsx — remove noindex or set explicitly to index
+// app/layout.tsx, remove noindex or set explicitly to index
 export const metadata = {
   robots: {
     index: true,
@@ -79,7 +79,7 @@ Check your base layout for a robots meta tag:
 If `noindex` is coming from an HTTP header rather than a meta tag, check your server or middleware config. In Next.js, check `next.config.js` for a custom headers configuration:
 
 ```js
-// next.config.js — remove any noindex from the headers array
+// next.config.js, remove any noindex from the headers array
 module.exports = {
   async headers() {
     return [

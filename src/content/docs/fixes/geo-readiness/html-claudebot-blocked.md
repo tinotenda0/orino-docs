@@ -11,7 +11,7 @@ sidebar:
 
 Orino found `Disallow: /` under `User-agent: ClaudeBot` in your project's `robots.txt` file. ClaudeBot is Anthropic's web crawler. Blocking it prevents Anthropic from indexing your content once deployed, which reduces the likelihood of your site appearing in Claude's responses.
 
-This check runs during disk-only audits — when Orino scans a plain HTML project without fetching a live URL. It reads the `robots.txt` file directly from your project directory.
+This check runs during disk-only audits, when Orino scans a plain HTML project without fetching a live URL. It reads the `robots.txt` file directly from your project directory.
 
 ## How to fix it
 

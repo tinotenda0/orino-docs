@@ -22,7 +22,7 @@ Allow: /
 Sitemap: https://example.com/sitemap-index.xml
 ```
 
-If you copied a robots.txt template from a different framework (for example `/_next/` for Next.js or `/_nuxt/` for Nuxt), remove that line — it is irrelevant in an Astro project.
+If you copied a robots.txt template from a different framework (for example `/_next/` for Next.js or `/_nuxt/` for Nuxt), remove that line; it is irrelevant in an Astro project.
 
 :::caution
 A common mistake is blocking all paths that start with an underscore to hide "internal" files. `/_astro/` contains built assets that must be publicly accessible for the site to render. Never block it.

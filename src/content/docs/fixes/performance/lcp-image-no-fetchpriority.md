@@ -90,4 +90,4 @@ In Chrome DevTools Network panel, find the hero image request. The Priority colu
 
 - [Hero image lazy-loaded](./lcp-image-lazy-loaded)
 - [LCP too slow](./lcp-too-slow)
-- [Raw `<img>` tags — Next.js](./nextjs-raw-img-tags)
+- [Raw `<img>` tags: Next.js](./nextjs-raw-img-tags)

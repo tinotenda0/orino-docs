@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Orino found images without explicit `width` and `height` attributes. The browser needs these values to calculate the image's aspect ratio and reserve space in the layout before the image loads. Without them, the surrounding content shifts down when the image arrives — this is cumulative layout shift (CLS), a Core Web Vitals metric and Google ranking signal.
+Orino found images without explicit `width` and `height` attributes. The browser needs these values to calculate the image's aspect ratio and reserve space in the layout before the image loads. Without them, the surrounding content shifts down when the image arrives; this is cumulative layout shift (CLS), a Core Web Vitals metric and Google ranking signal.
 
 This is a generic version of the check. For framework-specific instructions, see the related fixes below.
 
@@ -25,7 +25,7 @@ The fix is the same regardless of framework: every `<img>` tag needs both `width
 <img src="/hero.jpg" alt="Hero" width="1200" height="600" />
 ```
 
-You do not need to display the image at those exact dimensions — CSS controls the rendered size. The browser only needs the ratio.
+You do not need to display the image at those exact dimensions; CSS controls the rendered size. The browser only needs the ratio.
 
 ```css
 /* Scale the image responsively while preserving the reserved space */

@@ -41,31 +41,31 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: 'changelog' } }],
 				},
 				{
-					label: 'Fix Pages — Crawlability',
+					label: 'Fix Pages: Crawlability',
 					items: [{ autogenerate: { directory: 'fixes/crawlability' } }],
 				},
 				{
-					label: 'Fix Pages — Metadata',
+					label: 'Fix Pages: Metadata',
 					items: [{ autogenerate: { directory: 'fixes/metadata' } }],
 				},
 				{
-					label: 'Fix Pages — Structured Data',
+					label: 'Fix Pages: Structured Data',
 					items: [{ autogenerate: { directory: 'fixes/structured-data' } }],
 				},
 				{
-					label: 'Fix Pages — Performance',
+					label: 'Fix Pages: Performance',
 					items: [{ autogenerate: { directory: 'fixes/performance' } }],
 				},
 				{
-					label: 'Fix Pages — On-Page',
+					label: 'Fix Pages: On-Page',
 					items: [{ autogenerate: { directory: 'fixes/on-page' } }],
 				},
 				{
-					label: 'Fix Pages — Architecture',
+					label: 'Fix Pages: Architecture',
 					items: [{ autogenerate: { directory: 'fixes/architecture' } }],
 				},
 				{
-					label: 'Fix Pages — GEO Readiness',
+					label: 'Fix Pages: GEO Readiness',
 					items: [{ autogenerate: { directory: 'fixes/geo-readiness' } }],
 				},
 			],

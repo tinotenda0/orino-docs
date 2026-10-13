@@ -11,7 +11,7 @@ sidebar:
 
 One or more pages appear in your sitemap but no other page on the site links to them. Search engines primarily discover pages by following links. A sitemap entry tells Google that a page exists, but without internal links pointing to it, the page receives no crawl priority and inherits no authority from the rest of your site.
 
-These pages exist in your sitemap but are practically invisible to crawlers between scheduled sitemaps re-reads — which happen far less often than link-following.
+These pages exist in your sitemap but are practically invisible to crawlers between scheduled sitemaps re-reads, which happen far less often than link-following.
 
 ## How to fix it
 
@@ -22,10 +22,10 @@ Add internal links to the orphan pages from relevant content elsewhere on the si
 - **Case study:** link from your case studies index and from the relevant service or industry page.
 - **Documentation page:** add it to your docs navigation and link to it from related pages in the same section.
 
-If you cannot find a natural place to link to the page, that is a signal the page's topic is not well connected to the rest of your site. Either improve the page so it fits, or remove it from the sitemap — there is no benefit in sitemapping a page you are not actively promoting and that earns no links.
+If you cannot find a natural place to link to the page, that is a signal the page's topic is not well connected to the rest of your site. Either improve the page so it fits, or remove it from the sitemap; there is no benefit in sitemapping a page you are not actively promoting and that earns no links.
 
 :::caution
-Do not add links just to satisfy this check. A forced, out-of-context link harms the reader experience and will not fool Google. The fix is architectural — make the link natural by improving the surrounding content or the page itself.
+Do not add links just to satisfy this check. A forced, out-of-context link harms the reader experience and will not fool Google. The fix is architectural: make the link natural by improving the surrounding content or the page itself.
 :::
 
 ## Verify the fix

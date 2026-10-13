@@ -73,6 +73,6 @@ The "Images missing explicit dimensions" check should pass. In the rendered HTML
 
 ## Related fixes
 
-- [Raw `<img>` tags — Nuxt](./nuxt-raw-img-tags)
+- [Raw `<img>` tags: Nuxt](./nuxt-raw-img-tags)
 - [CLS too high](./cls-too-high)
 - [LCP too slow](./lcp-too-slow)

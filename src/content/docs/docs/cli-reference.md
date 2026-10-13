@@ -19,7 +19,7 @@ Runs a full SEO and GEO audit against a project directory, a live URL, or both. 
 | `--psi-key <key>` | string | none | Google PageSpeed Insights API key |
 | `--pages <number>` | number | `0` | Pages to audit beyond the homepage, sampled from the sitemap |
 | `--fail-on <level>` | string | `critical` | Severity at or above which the run exits `1`: `critical`, `warning`, or `any` |
-| `--baseline <path>` | string | none | Baseline file — only findings not in the baseline trigger `--fail-on` |
+| `--baseline <path>` | string | none | Baseline file; only findings not in the baseline trigger `--fail-on` |
 | `--no-url` | boolean | none | Skip all live URL checks |
 | `--no-codebase` | boolean | none | Skip all codebase analysis |
 | `--quiet` | boolean | `false` | Print criticals and score summary only |
@@ -73,7 +73,7 @@ The URL is only used to write links. `orino fix` doesn't fetch anything and work
 
 ### orino baseline
 
-Runs the same audit pipeline and writes the current findings to a baseline file, so a later audit can fail only on regressions. Always exits `0` on success — a baseline records the status quo, it does not judge it.
+Runs the same audit pipeline and writes the current findings to a baseline file, so a later audit can fail only on regressions. Always exits `0` on success: a baseline records the status quo; it does not judge it.
 
 ```bash
 npx orino-cli baseline --output ./orino-baseline.json
@@ -140,7 +140,7 @@ Passing `--no-codebase` without `--url` will trigger the URL prompt in interacti
 
 ## Multi-page auditing
 
-By default Orino audits the homepage only. Pass `--pages <number>` to sample additional pages from your sitemap and run the full URL check suite on each — metadata, on-page, structured data, canonical, and internal-link checks.
+By default Orino audits the homepage only. Pass `--pages <number>` to sample additional pages from your sitemap and run the full URL check suite on each: metadata, on-page, structured data, canonical, and internal-link checks.
 
 ```bash
 npx orino-cli audit --url https://example.com --pages 25
@@ -151,23 +151,23 @@ npx orino-cli audit --url https://example.com --pages 25
 - **Politeness.** Pages are fetched in parallel in batches of five, with a two-second pause between batches and a sixty-second overall cap. Pages returning a non-200 status are logged as an info finding and skipped.
 - **Scoring and output.** The score is calculated across every page combined. In `--quiet` mode a per-page summary table is printed, and every finding records which page it came from. The `pagesAudited` field in `--json` output reports the total.
 
-Site-level checks — robots.txt, sitemap validity, PageSpeed Insights, codebase analysis, and GEO readiness — always run once, not per page.
+Site-level checks (robots.txt, sitemap validity, PageSpeed Insights, codebase analysis, and GEO readiness) always run once, not per page.
 
 ## Exit codes
 
 | Code | Meaning |
 |------|---------|
-| `0` | Audit passed the threshold — no issues at or above the `--fail-on` level |
-| `1` | Audit failed the threshold — issues found at or above the `--fail-on` level |
-| `2` | Configuration error — invalid flags, a missing baseline file, a malformed config file, or no supported framework and no URL |
+| `0` | Audit passed the threshold: no issues at or above the `--fail-on` level |
+| `1` | Audit failed the threshold: issues found at or above the `--fail-on` level |
+| `2` | Configuration error: invalid flags, a missing baseline file, a malformed config file, or no supported framework and no URL |
 
-The `--fail-on <level>` flag controls what counts as a failure: `critical` (the default), `warning` (critical **or** warning), or `any`. Because the default is `critical`, the default behaviour matches previous releases — a run with critical issues exits `1`.
+The `--fail-on <level>` flag controls what counts as a failure: `critical` (the default), `warning` (critical **or** warning), or `any`. Because the default is `critical`, the default behaviour matches previous releases, a run with critical issues exits `1`.
 
 Exit codes apply in every output mode, including `--json` and `--quiet`, so a misconfigured CI job fails loudly with code `2` instead of reporting an empty perfect score.
 
 ## Baselines
 
-A baseline lets CI fail only on *new* issues rather than pre-existing ones — useful when adopting Orino on a site that already has findings you cannot fix immediately.
+A baseline lets CI fail only on *new* issues rather than pre-existing ones, which is useful when adopting Orino on a site that already has findings you cannot fix immediately.
 
 1. Record the current state once and commit it:
 
@@ -181,7 +181,7 @@ A baseline lets CI fail only on *new* issues rather than pre-existing ones — u
    npx orino-cli audit --url https://example.com --fail-on critical --baseline ./orino-baseline.json
    ```
 
-A finding is treated as **new** when its check ID does not appear in the baseline's `findings` array. Location is not compared — if the check ID was already known, it is not counted as a regression. Only new findings at or above the `--fail-on` level trigger exit code `1`. The `--json` output reports the new findings in `newFindings` and sets `baselineCompared` to `true`.
+A finding is treated as **new** when its check ID does not appear in the baseline's `findings` array. Location is not compared: if the check ID was already known, it is not counted as a regression. Only new findings at or above the `--fail-on` level trigger exit code `1`. The `--json` output reports the new findings in `newFindings` and sets `baselineCompared` to `true`.
 
 ## CI/CD usage
 
@@ -259,7 +259,7 @@ When `--json` is set, the output includes CI-oriented fields alongside the score
 | Field | Type | Description |
 |-------|------|-------------|
 | `exitCode` | number | The exit code the process will use (`0`, `1`, or `2`) |
-| `pagesAudited` | number | Total pages audited — homepage plus any sampled with `--pages` |
+| `pagesAudited` | number | Total pages audited: homepage plus any sampled with `--pages` |
 | `baselineCompared` | boolean | Whether a baseline was supplied and compared |
 | `newFindings` | string[] | Check IDs of findings not present in the baseline (empty when no baseline) |
 

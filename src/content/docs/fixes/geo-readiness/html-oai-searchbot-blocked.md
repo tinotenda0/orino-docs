@@ -11,7 +11,7 @@ sidebar:
 
 Orino found `Disallow: /` under `User-agent: OAI-SearchBot` in your project's `robots.txt` file. OAI-SearchBot is ChatGPT's real-time web search crawler. Blocking it means your site cannot appear in ChatGPT's web-search-powered answers once deployed.
 
-This check runs during disk-only audits — when Orino scans a plain HTML project without fetching a live URL. It reads the `robots.txt` file directly from your project directory.
+This check runs during disk-only audits, when Orino scans a plain HTML project without fetching a live URL. It reads the `robots.txt` file directly from your project directory.
 
 ## How to fix it
 

@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Googlebot discovers pages by following links. The deeper a page sits in your site's link graph — measured in clicks from the homepage — the less often it is crawled and the less authority it inherits. Pages requiring more than 3 clicks tend to be revisited infrequently, which means updates to those pages take longer to appear in search results.
+Googlebot discovers pages by following links. The deeper a page sits in your site's link graph (measured in clicks from the homepage) the less often it is crawled and the less authority it inherits. Pages requiring more than 3 clicks tend to be revisited infrequently, which means updates to those pages take longer to appear in search results.
 
 This check builds a live link graph from your site and reports any page where the shortest path from the homepage exceeds 3 links.
 
@@ -26,7 +26,7 @@ The goal is to reduce the minimum number of clicks required to reach the deep pa
 **Add "related content" links on higher-level pages.** A relevant blog post or product page at depth 2 can link to deeper pages on related topics. This is both good architecture and useful for readers.
 
 :::note
-The check measures the shortest path through your live site's actual links — not your intended URL structure. A page at `/blog/2022/january/my-post` might be depth 2 if the blog index links to it directly, or depth 4 if it only appears in an archive. Audit the actual link graph, not just the URL.
+The check measures the shortest path through your live site's actual links, not your intended URL structure. A page at `/blog/2022/january/my-post` might be depth 2 if the blog index links to it directly, or depth 4 if it only appears in an archive. Audit the actual link graph, not just the URL.
 :::
 
 ## Verify the fix

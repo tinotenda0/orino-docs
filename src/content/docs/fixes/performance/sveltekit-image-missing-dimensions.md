@@ -48,7 +48,7 @@ The plugin sets `width` and `height` automatically from the source file.
 
 **Option 2: Add explicit dimensions to the raw `<img>` tag**
 
-If `<enhanced:img>` is not suitable — for example, with dynamic or remote image sources — add `width` and `height` directly:
+If `<enhanced:img>` is not suitable (for example, with dynamic or remote image sources) add `width` and `height` directly:
 
 ```svelte
 <img
@@ -85,6 +85,6 @@ The "Images missing explicit dimensions" check should pass. In the built HTML, `
 
 ## Related fixes
 
-- [Raw `<img>` tags — SvelteKit](./sveltekit-raw-img-tags)
+- [Raw `<img>` tags: SvelteKit](./sveltekit-raw-img-tags)
 - [CLS too high](./cls-too-high)
 - [LCP too slow](./lcp-too-slow)

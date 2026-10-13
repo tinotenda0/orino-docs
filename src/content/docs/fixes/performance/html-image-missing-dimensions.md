@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Orino found `<img>` tags in your HTML files without explicit `width` and `height` attributes. Without them, the browser has no way to know how much vertical space to reserve before the image loads. When the image arrives, it pushes the surrounding content down — this is cumulative layout shift (CLS), which Google measures as a ranking signal.
+Orino found `<img>` tags in your HTML files without explicit `width` and `height` attributes. Without them, the browser has no way to know how much vertical space to reserve before the image loads. When the image arrives, it pushes the surrounding content down; this is cumulative layout shift (CLS), which Google measures as a ranking signal.
 
 ## How to fix it
 
@@ -38,7 +38,7 @@ With this combination, the browser reserves the correct space from the intrinsic
 
 If you do not know an image's dimensions:
 
-- Open the file in any image editor or viewer — dimensions are shown in the metadata.
+- Open the file in any image editor or viewer; dimensions are shown in the metadata.
 - In the terminal: `file images/hero.jpg` prints the dimensions on most systems.
 - In Chrome DevTools: hover the image `src` in the Elements panel and it shows a preview with dimensions.
 

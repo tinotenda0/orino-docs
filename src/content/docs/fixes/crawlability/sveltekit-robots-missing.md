@@ -25,7 +25,7 @@ Sitemap: https://example.com/sitemap.xml
 Replace `https://example.com` with your actual domain. Add `Disallow` rules for any paths that should not be indexed.
 
 :::tip
-Do not disallow `/_app/` — that directory contains SvelteKit's compiled JavaScript and CSS. Blocking it prevents Googlebot from rendering your pages. See [/_app/ blocked in robots.txt](/fixes/crawlability/sveltekit-robots-blocking-static).
+Do not disallow `/_app/`: that directory contains SvelteKit's compiled JavaScript and CSS. Blocking it prevents Googlebot from rendering your pages. See [/_app/ blocked in robots.txt](/fixes/crawlability/sveltekit-robots-blocking-static).
 :::
 
 ## Verify the fix

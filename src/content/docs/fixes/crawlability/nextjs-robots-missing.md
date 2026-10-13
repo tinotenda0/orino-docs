@@ -33,7 +33,7 @@ export default function robots(): MetadataRoute.Robots {
 Replace `https://example.com` with your actual domain. Add paths to `disallow` for any routes you want to keep out of search results.
 
 :::tip
-`app/robots.ts` is better than a static file when you need environment variables — for example, using `process.env.NEXT_PUBLIC_SITE_URL` as the sitemap URL so the value differs between staging and production.
+`app/robots.ts` is better than a static file when you need environment variables, for example, using `process.env.NEXT_PUBLIC_SITE_URL` as the sitemap URL so the value differs between staging and production.
 :::
 
 ## Verify the fix

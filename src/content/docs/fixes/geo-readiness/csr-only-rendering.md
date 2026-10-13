@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-The HTML response for your homepage contains fewer than 100 characters of visible text after scripts and styles are removed. Your site is rendering content exclusively in the browser (client-side rendering). AI crawlers — including GPTBot, OAI-SearchBot, and PerplexityBot — do not execute JavaScript. They receive an effectively empty page.
+The HTML response for your homepage contains fewer than 100 characters of visible text after scripts and styles are removed. Your site is rendering content exclusively in the browser (client-side rendering). AI crawlers (including GPTBot, OAI-SearchBot, and PerplexityBot) do not execute JavaScript. They receive an effectively empty page.
 
 This is the most severe GEO issue you can have. A crawler that sees no content cannot cite you for anything.
 
@@ -24,7 +24,7 @@ In the App Router, pages are server components by default. The most common cause
 Move `'use client'` down to only the components that require browser APIs or interactivity:
 
 ```tsx
-// app/page.tsx — keep this a server component, no 'use client' here
+// app/page.tsx, keep this a server component, no 'use client' here
 import { HeroSection } from '@/components/HeroSection'
 import { InteractiveWidget } from '@/components/InteractiveWidget'
 
@@ -54,7 +54,7 @@ Check `nuxt.config.ts` for `ssr: false` and remove it. SSR is enabled by default
 ```ts
 // nuxt.config.ts
 export default defineNuxtConfig({
-  // Remove this line — SSR is on by default
+  // Remove this line: SSR is on by default
   // ssr: false,
 })
 ```

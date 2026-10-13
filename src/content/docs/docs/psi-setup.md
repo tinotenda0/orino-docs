@@ -47,7 +47,7 @@ Add that line to `~/.zshrc` or `~/.bashrc`. Once set, every audit picks it up au
 
 ## What happens without a key
 
-The audit still runs and completes. The four live performance checks (LCP, CLS, INP, and TTFB) are skipped rather than failed. The terminal shows `PageSpeed API unavailable — performance checks skipped` next to each one.
+The audit still runs and completes. The four live performance checks (LCP, CLS, INP, and TTFB) are skipped rather than failed. The terminal shows `PageSpeed API unavailable: performance checks skipped` next to each one.
 
 Codebase performance checks (hero image lazy loading, missing `fetchpriority`, raw `<img>` tags, and images without explicit dimensions) still run regardless of whether a key is present. Only the PSI-dependent metrics are affected.
 

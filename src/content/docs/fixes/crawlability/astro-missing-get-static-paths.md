@@ -13,7 +13,7 @@ Astro is a static site generator by default. A file like `src/pages/blog/[slug].
 
 ## How to fix it
 
-Export `getStaticPaths()` from the component frontmatter. It returns an array of `{ params, props }` objects — one per page.
+Export `getStaticPaths()` from the component frontmatter. It returns an array of `{ params, props }` objects, one per page.
 
 ```astro
 ---
@@ -41,7 +41,7 @@ const { post } = Astro.props
 </html>
 ```
 
-If the content is truly dynamic — real-time data, user-generated content — switch to server-side rendering instead.
+If the content is truly dynamic (real-time data, user-generated content) switch to server-side rendering instead.
 
 ```ts
 // astro.config.ts

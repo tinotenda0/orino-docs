@@ -11,7 +11,7 @@ sidebar:
 
 Orino found `Disallow: /` under `User-agent: PerplexityBot` in your project's `robots.txt` file. Perplexity.ai is one of the highest-citation-volume AI search engines. Blocking PerplexityBot makes your content invisible to every Perplexity query once deployed, regardless of how relevant it is.
 
-This check runs during disk-only audits — when Orino scans a plain HTML project without fetching a live URL. It reads the `robots.txt` file directly from your project directory.
+This check runs during disk-only audits, when Orino scans a plain HTML project without fetching a live URL. It reads the `robots.txt` file directly from your project directory.
 
 ## How to fix it
 

@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Orino found raw `<img>` tags in `.svelte` files in your SvelteKit project. SvelteKit does not ship a built-in image component, but `@sveltejs/enhanced-img` provides `<enhanced:img>` — a build-time image processor that generates WebP/AVIF variants, creates responsive `srcset`, and adds correct `width`/`height` to prevent CLS.
+Orino found raw `<img>` tags in `.svelte` files in your SvelteKit project. SvelteKit does not ship a built-in image component, but `@sveltejs/enhanced-img` provides `<enhanced:img>`, a build-time image processor that generates WebP/AVIF variants, creates responsive `srcset`, and adds correct `width`/`height` to prevent CLS.
 
 ## How to fix it
 
@@ -30,7 +30,7 @@ export default defineConfig({
 })
 ```
 
-Replace raw `<img>` tags with `<enhanced:img>`. You do not import anything — the custom element is processed by the plugin at build time. Images must be local files (not remote URLs).
+Replace raw `<img>` tags with `<enhanced:img>`. You do not import anything; the custom element is processed by the plugin at build time. Images must be local files (not remote URLs).
 
 ```svelte
 <!-- before -->
@@ -52,10 +52,10 @@ The plugin reads the source image dimensions automatically, so you do not need t
 />
 ```
 
-**For remote images** that `<enhanced:img>` cannot process at build time, use a raw `<img>` with explicit dimensions. There is no SvelteKit-native solution for remote image optimisation — route requests through an image CDN or proxy if you need it.
+**For remote images** that `<enhanced:img>` cannot process at build time, use a raw `<img>` with explicit dimensions. There is no SvelteKit-native solution for remote image optimisation, route requests through an image CDN or proxy if you need it.
 
 ```svelte
-<!-- acceptable for remote images — always add explicit dimensions -->
+<!-- acceptable for remote images, always add explicit dimensions -->
 <img
   src="https://cdn.example.com/hero.jpg"
   alt="Hero"

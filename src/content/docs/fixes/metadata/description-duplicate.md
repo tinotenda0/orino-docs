@@ -9,12 +9,12 @@ sidebar:
 
 ## What this means
 
-Two or more of your pages have the same meta description. The description is the snippet Google shows under the title in search results. When several pages share one description, none of them describes its own content accurately, so Google is more likely to ignore the tag and generate its own snippet from the page body — usually a worse result than a description written for that page.
+Two or more of your pages have the same meta description. The description is the snippet Google shows under the title in search results. When several pages share one description, none of them describes its own content accurately, so Google is more likely to ignore the tag and generate its own snippet from the page body, usually a worse result than a description written for that page.
 
 Duplicate descriptions almost always come from a single template applied site-wide without per-page overrides.
 
 :::note
-This check compares descriptions across pages. For plain HTML projects, Orino compares every HTML file in the project. For live-URL audits, run with [`--pages`](/docs/cli-reference#multi-page-auditing) to fetch a sample of pages and compare them. Without `--pages`, only the homepage is fetched, so the check reports as skipped rather than guessing — cross-page uniqueness cannot be verified from one page.
+This check compares descriptions across pages. For plain HTML projects, Orino compares every HTML file in the project. For live-URL audits, run with [`--pages`](/docs/cli-reference#multi-page-auditing) to fetch a sample of pages and compare them. Without `--pages`, only the homepage is fetched, so the check reports as skipped rather than guessing, cross-page uniqueness cannot be verified from one page.
 :::
 
 ## How to fix it

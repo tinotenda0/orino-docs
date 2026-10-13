@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-LCP (Largest Contentful Paint) measures how long it takes for the largest visible element — usually a hero image or a large heading — to finish rendering. Google's threshold is ≤2.5s on mobile. Above 4s, roughly 35% of mobile visitors abandon the page before it finishes loading.
+LCP (Largest Contentful Paint) measures how long it takes for the largest visible element (usually a hero image or a large heading) to finish rendering. Google's threshold is ≤2.5s on mobile. Above 4s, roughly 35% of mobile visitors abandon the page before it finishes loading.
 
 LCP is the primary Core Web Vital that Google uses to assess page experience. A slow LCP on a well-ranked page is an active drag on its position.
 
@@ -26,7 +26,7 @@ If the LCP element is an image, it should have `fetchpriority="high"` and no `lo
 
 **2. Reduce TTFB**
 
-LCP cannot start until the HTML arrives. If TTFB is above 600ms, fix that first — it compresses every other metric. See [TTFB slow](./ttfb-slow).
+LCP cannot start until the HTML arrives. If TTFB is above 600ms, fix that first; it compresses every other metric. See [TTFB slow](./ttfb-slow).
 
 **3. Serve modern image formats**
 

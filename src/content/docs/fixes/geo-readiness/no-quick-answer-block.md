@@ -9,13 +9,13 @@ sidebar:
 
 ## What this means
 
-Your homepage opens with generic marketing text — phrases like "welcome to", "we are", "our company", "founded in", or "we're proud to". AI Overviews and Perplexity cite from the first 30% of page content 55% of the time. Generic opening text produces no citation value because it says nothing specific enough to quote.
+Your homepage opens with generic marketing text: phrases like "welcome to", "we are", "our company", "founded in", or "we're proud to". AI Overviews and Perplexity cite from the first 30% of page content 55% of the time. Generic opening text produces no citation value because it says nothing specific enough to quote.
 
 Orino checks the first 300 characters of your homepage's visible body text, after removing navigation, headers, footers, and scripts.
 
 ## How to fix it
 
-Rewrite the opening content of your homepage to lead with a specific, direct statement. The first sentence should tell a first-time visitor — or an AI summarising your page — exactly what you do and for whom.
+Rewrite the opening content of your homepage to lead with a specific, direct statement. The first sentence should tell a first-time visitor (or an AI summarising your page) exactly what you do and for whom.
 
 :::danger
 Do not open with:

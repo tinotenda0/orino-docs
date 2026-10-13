@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Orino found an image in a hero or header component file with `loading="lazy"`. Lazy loading is correct for images below the fold, but the opposite of what you want for the largest element on the page. It tells the browser to deprioritise fetching the image until it is near the viewport — which for a hero image is immediately, so the browser wastes time discovering this late. This directly delays LCP.
+Orino found an image in a hero or header component file with `loading="lazy"`. Lazy loading is correct for images below the fold, but the opposite of what you want for the largest element on the page. It tells the browser to deprioritise fetching the image until it is near the viewport, which for a hero image is immediately, so the browser wastes time discovering this late. This directly delays LCP.
 
 ## How to fix it
 
@@ -20,7 +20,7 @@ Next.js `<Image>` is lazy by default. To make it eager and hint that it is the L
 ```tsx
 import Image from 'next/image'
 
-// before — wrong for a hero image
+// before, wrong for a hero image
 <Image src="/hero.jpg" alt="Hero" width={1200} height={600} loading="lazy" />
 
 // after
@@ -69,7 +69,7 @@ Remove `loading="lazy"` from `<NuxtImg>` and add `fetchpriority="high"` or use t
 ```
 
 :::caution
-Only apply `priority` or `fetchpriority="high"` to the single LCP image. Marking multiple images as high priority defeats the purpose — the browser can only prioritise one thing at a time.
+Only apply `priority` or `fetchpriority="high"` to the single LCP image. Marking multiple images as high priority defeats the purpose: the browser can only prioritise one thing at a time.
 :::
 
 ## Verify the fix
@@ -86,4 +86,4 @@ You can also confirm in Chrome DevTools. In the Network panel, the LCP image sho
 
 - [Hero image missing fetchpriority](./lcp-image-no-fetchpriority)
 - [LCP too slow](./lcp-too-slow)
-- [Raw `<img>` tags — Next.js](./nextjs-raw-img-tags)
+- [Raw `<img>` tags: Next.js](./nextjs-raw-img-tags)

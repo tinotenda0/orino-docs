@@ -11,11 +11,11 @@ sidebar:
 
 The page has under 300 visible words. Thin pages are a persistent ranking problem: they rarely satisfy a search query well enough to rank, and Google crawls them less frequently over time.
 
-For AI search engines — ChatGPT, Perplexity, Gemini — thin content is a more acute problem. These tools look for substantive pages to cite and quote. A page with 80 words of marketing copy will not be quoted.
+For AI search engines (ChatGPT, Perplexity, Gemini) thin content is a more acute problem. These tools look for substantive pages to cite and quote. A page with 80 words of marketing copy will not be quoted.
 
 ## How to fix it
 
-Add real content. There is no word count that unlocks rankings — 300 is a floor, not a target. The real question is whether the page fully covers what someone searching for this topic needs to know.
+Add real content. There is no word count that unlocks rankings; 300 is a floor, not a target. The real question is whether the page fully covers what someone searching for this topic needs to know.
 
 **What actually helps:**
 

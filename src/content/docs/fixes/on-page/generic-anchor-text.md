@@ -15,7 +15,7 @@ AI search engines use link context when deciding how to attribute and cite conte
 
 ## How to fix it
 
-Replace each generic phrase with a short description of what the linked page contains. The fix is the same regardless of framework — it is about the text inside the link element, not the component used to render it.
+Replace each generic phrase with a short description of what the linked page contains. The fix is the same regardless of framework; it is about the text inside the link element, not the component used to render it.
 
 **Before:**
 ```html
@@ -34,7 +34,7 @@ Replace each generic phrase with a short description of what the linked page con
 The test: if you read the anchor text alone, with no surrounding context, you should know where the link goes and roughly what you will find there.
 
 :::tip
-Descriptive anchor text also improves accessibility. Screen readers can navigate a page by listing all links — "Click here, click here, click here" is useless. "View pricing plans, See all features, Read case study" is not.
+Descriptive anchor text also improves accessibility. Screen readers can navigate a page by listing all links: "Click here, click here, click here" is useless. "View pricing plans, See all features, Read case study" is not.
 :::
 
 ## Verify the fix

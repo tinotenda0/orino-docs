@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Your `robots.txt` blocks `PerplexityBot` with `Disallow: /`. Perplexity.ai is one of the highest-citation-volume AI search engines — it surfaces sources prominently and users click through. Blocking PerplexityBot makes your content invisible to every Perplexity query, regardless of how relevant it is.
+Your `robots.txt` blocks `PerplexityBot` with `Disallow: /`. Perplexity.ai is one of the highest-citation-volume AI search engines; it surfaces sources prominently and users click through. Blocking PerplexityBot makes your content invisible to every Perplexity query, regardless of how relevant it is.
 
 ## How to fix it
 

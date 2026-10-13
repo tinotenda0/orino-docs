@@ -49,7 +49,7 @@ import { Image } from 'astro:assets'
 
 **Option 2: Add explicit dimensions to the raw `<img>` tag**
 
-If you cannot migrate to `<Image>` — for example, images in `public/` or generated at runtime — add `width` and `height` directly:
+If you cannot migrate to `<Image>` (for example, images in `public/` or generated at runtime) add `width` and `height` directly:
 
 ```astro
 <!-- acceptable when <Image> is not an option -->
@@ -77,10 +77,10 @@ Re-run the audit from your project root:
 npx orino-cli audit
 ```
 
-The "Images missing explicit dimensions" check should pass. To confirm, inspect the built HTML — `<Image>` outputs `width` and `height` attributes matching the source image dimensions.
+The "Images missing explicit dimensions" check should pass. To confirm, inspect the built HTML: `<Image>` outputs `width` and `height` attributes matching the source image dimensions.
 
 ## Related fixes
 
-- [Raw `<img>` tags — Astro](./astro-raw-img-tags)
+- [Raw `<img>` tags: Astro](./astro-raw-img-tags)
 - [CLS too high](./cls-too-high)
 - [LCP too slow](./lcp-too-slow)

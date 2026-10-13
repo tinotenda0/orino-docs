@@ -2,7 +2,7 @@
 @import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap");
 
 /*
- * Snap / Spring / Field — the Orino design language, mapped onto Starlight.
+ * Snap / Spring / Field, the Orino design language, mapped onto Starlight.
  * Law 1: the system snaps (one-frame state changes, no easing).
  * Law 2: objects have mass (springs + overshoot for anything touchable).
  * Law 3: green is a surface (full-bleed #73E59E blocks, never a tint or glow).
@@ -41,7 +41,7 @@
 }
 
 /* ---------------------------------------------------------------- */
-/* Palette — dark (night field)                                     */
+/* Palette, dark (night field)                                     */
 /* ---------------------------------------------------------------- */
 :root,
 ::backdrop {
@@ -81,7 +81,7 @@
 }
 
 /* ---------------------------------------------------------------- */
-/* Palette — light (gallery field)                                  */
+/* Palette, light (gallery field)                                  */
 /* ---------------------------------------------------------------- */
 :root[data-theme="light"],
 [data-theme="light"] ::backdrop {
@@ -226,7 +226,7 @@ h1#_top {
 }
 
 /* ---------------------------------------------------------------- */
-/* Header — Swiss cell bar                                          */
+/* Header, Swiss cell bar                                          */
 /* ---------------------------------------------------------------- */
 header.header {
   border-bottom: 2px solid var(--o-border-strong);
@@ -298,7 +298,7 @@ starlight-theme-select select {
 }
 
 /* ---------------------------------------------------------------- */
-/* Right rail — on this page                                        */
+/* Right rail, on this page                                        */
 /* ---------------------------------------------------------------- */
 #starlight__on-this-page,
 #starlight__on-this-page--mobile {
@@ -323,7 +323,7 @@ starlight-toc a[aria-current="true"] {
 }
 
 /* ---------------------------------------------------------------- */
-/* Cards — chalk panels with mass (Law 2)                           */
+/* Cards, chalk panels with mass (Law 2)                           */
 /* ---------------------------------------------------------------- */
 .card {
   border: 2px solid var(--o-border);
@@ -433,7 +433,7 @@ starlight-toc a[aria-current="true"] {
 }
 
 /* ---------------------------------------------------------------- */
-/* Asides — flat panels, mono label chips (no tints, Law 3)         */
+/* Asides, flat panels, mono label chips (no tints, Law 3)         */
 /* ---------------------------------------------------------------- */
 .starlight-aside {
   border: 2px solid var(--o-border);
@@ -468,7 +468,7 @@ starlight-toc a[aria-current="true"] {
 }
 
 /* ---------------------------------------------------------------- */
-/* Code blocks — always night terminals, ink-slab framing           */
+/* Code blocks, always night terminals, ink-slab framing           */
 /* ---------------------------------------------------------------- */
 .expressive-code {
   --ec-brdRad: 0;

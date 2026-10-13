@@ -11,7 +11,7 @@ sidebar:
 
 Orino found `Disallow: /` under `User-agent: GPTBot` in your project's `robots.txt` file. This block prevents OpenAI's crawler from indexing your content once the site is deployed.
 
-This check runs during disk-only audits — when Orino scans a plain HTML project without fetching a live URL. It reads the `robots.txt` file directly from your project directory.
+This check runs during disk-only audits, when Orino scans a plain HTML project without fetching a live URL. It reads the `robots.txt` file directly from your project directory.
 
 :::note
 GPTBot is OpenAI's training crawler. Blocking it keeps your content out of OpenAI's training data but does not prevent ChatGPT from citing you via real-time web search. That is controlled by OAI-SearchBot. See [html-oai-searchbot-blocked](./html-oai-searchbot-blocked) if that is also blocked.

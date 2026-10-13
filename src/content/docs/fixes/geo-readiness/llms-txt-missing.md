@@ -11,7 +11,7 @@ sidebar:
 
 Your site has no `llms.txt` at `/llms.txt`. The `llms.txt` standard gives AI systems a curated map of your most important pages. Without it, crawlers either discover your content opportunistically or skip it entirely when building summaries and answers.
 
-With it, you tell AI systems directly which pages matter and why — rather than leaving that inference to a generic crawl.
+With it, you tell AI systems directly which pages matter and why, rather than leaving that inference to a generic crawl.
 
 ## How to fix it
 
@@ -45,7 +45,7 @@ Where you save the file depends on your framework:
 | HTML | `llms.txt` (project root) | `/llms.txt` |
 
 :::tip
-Include only your most useful pages — 10 to 20 is a good target. A curated list with meaningful descriptions is more valuable to AI systems than a dump of every URL. Descriptions after the colon are read directly; make them specific.
+Include only your most useful pages; 10 to 20 is a good target. A curated list with meaningful descriptions is more valuable to AI systems than a dump of every URL. Descriptions after the colon are read directly; make them specific.
 :::
 
 ## Verify the fix

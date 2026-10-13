@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Orino found images in your Next.js project — either `<Image>` from `next/image` or raw `<img>` tags — missing `width` or `height` attributes. Without dimensions, the browser cannot reserve space before the image loads, so the layout shifts when the image arrives. This raises your CLS score and harms Core Web Vitals ranking.
+Orino found images in your Next.js project (either `<Image>` from `next/image` or raw `<img>` tags) missing `width` or `height` attributes. Without dimensions, the browser cannot reserve space before the image loads, so the layout shifts when the image arrives. This raises your CLS score and harms Core Web Vitals ranking.
 
 ## How to fix it
 
@@ -17,7 +17,7 @@ Orino found images in your Next.js project — either `<Image>` from `next/image
 
 Next.js requires `width` and `height` on `<Image>` unless you use the `fill` prop. If you see a runtime error or this check fires, you are likely missing one or both.
 
-**For local images, use a static import.** Next.js reads the dimensions from the file at build time — you do not need to provide them manually.
+**For local images, use a static import.** Next.js reads the dimensions from the file at build time; you do not need to provide them manually.
 
 ```tsx
 import Image from 'next/image'
@@ -79,10 +79,10 @@ Re-run the audit:
 npx orino-cli audit
 ```
 
-The "Images missing explicit dimensions" check should pass. In the browser, inspect the rendered `<img>` element — it should have explicit `width` and `height` attributes set by Next.js.
+The "Images missing explicit dimensions" check should pass. In the browser, inspect the rendered `<img>` element; it should have explicit `width` and `height` attributes set by Next.js.
 
 ## Related fixes
 
-- [Raw `<img>` tags — Next.js](./nextjs-raw-img-tags)
+- [Raw `<img>` tags: Next.js](./nextjs-raw-img-tags)
 - [Hero image lazy-loaded](./lcp-image-lazy-loaded)
 - [CLS too high](./cls-too-high)

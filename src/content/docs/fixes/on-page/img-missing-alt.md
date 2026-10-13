@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-One or more images are missing the `alt` attribute entirely. This is different from `alt=""` — an empty attribute is a valid way to mark a decorative image, telling screen readers to skip it. A completely absent `alt` is an error.
+One or more images are missing the `alt` attribute entirely. This is different from `alt=""`; an empty attribute is a valid way to mark a decorative image, telling screen readers to skip it. A completely absent `alt` is an error.
 
 Google cannot understand what an image contains without alt text, so those images are excluded from Google Image search results. Missing `alt` also fails WCAG 1.1.1, meaning screen reader users receive no information about the image content.
 
@@ -17,12 +17,12 @@ Google cannot understand what an image contains without alt text, so those image
 
 For every image, decide whether it conveys meaning or is purely decorative, then handle it accordingly.
 
-**Meaningful image — describe the content:**
+**Meaningful image: describe the content:**
 ```html
 <img src="/team/sarah-chen.jpg" alt="Sarah Chen, Head of Design" />
 ```
 
-**Decorative image — add an empty alt explicitly:**
+**Decorative image: add an empty alt explicitly:**
 ```html
 <img src="/decorative-wave.svg" alt="" />
 ```
@@ -34,10 +34,10 @@ Framework-specific examples follow the same logic with different components:
 ```tsx
 import Image from 'next/image'
 
-// Meaningful — the alt prop is required by Next.js TypeScript types
+// Meaningful: the alt prop is required by Next.js TypeScript types
 <Image src="/team/sarah-chen.jpg" alt="Sarah Chen, Head of Design" width={400} height={400} />
 
-// Decorative — pass an empty string
+// Decorative: pass an empty string
 <Image src="/wave.svg" alt="" width={200} height={50} />
 ```
 
@@ -60,7 +60,7 @@ import Image from 'next/image'
 <!-- Meaningful -->
 <img src="/team/sarah-chen.jpg" alt="Sarah Chen, Head of Design" />
 
-<!-- Meaningful — using enhanced:img -->
+<!-- Meaningful, using enhanced:img -->
 <enhanced:img src="/team/sarah-chen.jpg" alt="Sarah Chen, Head of Design" />
 
 <!-- Decorative -->
@@ -73,7 +73,7 @@ import Image from 'next/image'
 <!-- Meaningful -->
 <NuxtImg src="/team/sarah-chen.jpg" alt="Sarah Chen, Head of Design" />
 
-<!-- Decorative — plain img is fine for SVG icons -->
+<!-- Decorative, plain img is fine for SVG icons -->
 <img src="/wave.svg" alt="" />
 ```
 
@@ -88,7 +88,7 @@ import Image from 'next/image'
 ```
 
 :::tip
-A good alt description answers: if this image failed to load, what would the user be missing? Keep it under 125 characters and do not start with "Image of" or "Photo of" — that is redundant.
+A good alt description answers: if this image failed to load, what would the user be missing? Keep it under 125 characters and do not start with "Image of" or "Photo of"; that is redundant.
 :::
 
 ## Verify the fix

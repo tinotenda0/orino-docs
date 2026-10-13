@@ -35,10 +35,10 @@ The most common cause is a layout or shared component rendering an H1 alongside 
 
 ### Next.js App Router
 
-If your root layout contains an H1, remove it — only individual pages should declare an H1:
+If your root layout contains an H1, remove it; only individual pages should declare an H1:
 
 ```tsx
-// app/layout.tsx — do not put an H1 here
+// app/layout.tsx, do not put an H1 here
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en-GB">

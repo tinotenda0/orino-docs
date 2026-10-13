@@ -23,7 +23,7 @@ Allow: /
 Sitemap: https://example.com/sitemap.xml
 ```
 
-For more control — environment-aware rules, automatic sitemap registration — use `@nuxtjs/robots`.
+For more control (environment-aware rules, automatic sitemap registration) use `@nuxtjs/robots`.
 
 ```bash
 npm install @nuxtjs/robots

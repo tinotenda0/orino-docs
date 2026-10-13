@@ -16,12 +16,12 @@ Exporting `ssr = false` from `+page.ts` (or inside a `<script>` block in `+page.
 Remove the `ssr = false` export.
 
 ```ts
-// +page.ts — before
+// +page.ts, before
 export const ssr = false
 ```
 
 ```ts
-// +page.ts — after: remove the export entirely
+// +page.ts, after: remove the export entirely
 // If you need data, add a load function instead
 import type { PageLoad } from './$types'
 
@@ -54,7 +54,7 @@ If you need browser-only behaviour inside the component, use `browser` from `$ap
 ```
 
 :::danger
-`ssr = false` is sometimes used as a shortcut to suppress hydration errors or avoid `window is not defined` issues. Both are solvable without disabling SSR — disabling SSR makes the page invisible to search engines and is never the right fix.
+`ssr = false` is sometimes used as a shortcut to suppress hydration errors or avoid `window is not defined` issues. Both are solvable without disabling SSR; disabling SSR makes the page invisible to search engines and is never the right fix.
 :::
 
 ## Verify the fix

@@ -9,14 +9,14 @@ sidebar:
 
 ## What this means
 
-Your URL paths contain underscores (`_`) or uppercase letters. Google treats hyphens as word separators when it parses URLs — "about-us" is indexed as two words, "about" and "us". It does not split on underscores, so "about_us" is indexed as the single token "aboutus".
+Your URL paths contain underscores (`_`) or uppercase letters. Google treats hyphens as word separators when it parses URLs: "about-us" is indexed as two words, "about" and "us". It does not split on underscores, so "about_us" is indexed as the single token "aboutus".
 
 Uppercase letters introduce a related problem: a page accessible at both `/About-Us` and `/about-us` can appear to be two separate URLs, creating potential duplicate content issues and splitting any link equity between them.
 
 The convention for web URLs is lowercase, hyphen-separated. This check flags any route that departs from it.
 
 :::note
-Dynamic parameter placeholders such as `[productId]`, `[...slug]`, or `[[...slug]]` are part of your framework's routing syntax, not the final URL — they are excluded from this check. Only literal path segments are flagged.
+Dynamic parameter placeholders such as `[productId]`, `[...slug]`, or `[[...slug]]` are part of your framework's routing syntax, not the final URL; they are excluded from this check. Only literal path segments are flagged.
 :::
 
 ## How to fix it
@@ -93,7 +93,7 @@ Re-run the audit:
 npx orino-cli audit
 ```
 
-The check scans all detected route paths for underscores and uppercase in path segments. Once renamed — with redirects in place — the check passes.
+The check scans all detected route paths for underscores and uppercase in path segments. Once renamed (with redirects in place) the check passes.
 
 ## Related fixes
 

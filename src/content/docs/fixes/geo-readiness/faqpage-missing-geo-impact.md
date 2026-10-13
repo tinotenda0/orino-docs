@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Your site has informational pages (routes containing `/faq`, `/guide`, `/how-to`, `/learn`, or `/help`) but no `FAQPage` JSON-LD schema. FAQPage schema tells AI systems exactly what questions your pages answer, in structured form they can extract directly. Without it, they have to infer relevance from unstructured prose — which they do poorly compared to explicit markup.
+Your site has informational pages (routes containing `/faq`, `/guide`, `/how-to`, `/learn`, or `/help`) but no `FAQPage` JSON-LD schema. FAQPage schema tells AI systems exactly what questions your pages answer, in structured form they can extract directly. Without it, they have to infer relevance from unstructured prose, which they do poorly compared to explicit markup.
 
 FAQPage is the highest-impact schema type for GEO. AI Overviews and Perplexity citations both weight explicit Q&A content heavily.
 
@@ -44,7 +44,7 @@ Add `FAQPage` JSON-LD to the pages that contain question-and-answer content. Eac
 </script>
 ```
 
-Place this in the `<head>` of each FAQ, guide, or how-to page. The `text` field must be a self-contained answer — AI systems extract it verbatim, so "see above" or "as described below" are useless.
+Place this in the `<head>` of each FAQ, guide, or how-to page. The `text` field must be a self-contained answer; AI systems extract it verbatim, so "see above" or "as described below" are useless.
 
 ### Next.js (App Router)
 

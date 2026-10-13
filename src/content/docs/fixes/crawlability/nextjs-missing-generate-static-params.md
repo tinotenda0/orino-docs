@@ -29,7 +29,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 }
 ```
 
-If the route content is fully dynamic — for example, a user-specific dashboard — pre-rendering is not possible. Export `force-dynamic` instead.
+If the route content is fully dynamic (for example, a user-specific dashboard) pre-rendering is not possible. Export `force-dynamic` instead.
 
 ```tsx
 export const dynamic = 'force-dynamic'

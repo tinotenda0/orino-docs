@@ -9,7 +9,7 @@ sidebar:
 
 ## What this means
 
-Without a viewport meta tag, mobile browsers render the page at full desktop width and scale it down. The result is a tiny, unreadable page that users have to zoom into. Google uses mobile-first indexing — it crawls and ranks the mobile version of your site. A page with no viewport meta tag is treated as having a broken mobile experience.
+Without a viewport meta tag, mobile browsers render the page at full desktop width and scale it down. The result is a tiny, unreadable page that users have to zoom into. Google uses mobile-first indexing, it crawls and ranks the mobile version of your site. A page with no viewport meta tag is treated as having a broken mobile experience.
 
 ## How to fix it
 

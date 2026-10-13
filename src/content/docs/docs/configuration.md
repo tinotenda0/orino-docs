@@ -3,7 +3,7 @@ title: Configuration
 description: Persist settings and suppress false positives with an orino.config.json file.
 ---
 
-A config file lets you persist audit settings and silence false positives without passing flags on every run. It is optional — Orino works with zero configuration — but it is the right home for a project's URL, ignore rules, and CI thresholds.
+A config file lets you persist audit settings and silence false positives without passing flags on every run. It is optional (Orino works with zero configuration) but it is the right home for a project's URL, ignore rules, and CI thresholds.
 
 ## Creating a config file
 
@@ -23,7 +23,7 @@ Orino checks these locations in order and uses the first one it finds:
 2. `.orino/config.json`
 3. An `"orino"` key inside `package.json`
 
-The dedicated `orino.config.json` and `.orino/config.json` files may contain `//` and `/* */` comments — the template `orino init` writes relies on this. The `package.json` variant must be strict JSON, since it shares a file with your package manifest.
+The dedicated `orino.config.json` and `.orino/config.json` files may contain `//` and `/* */` comments; the template `orino init` writes relies on this. The `package.json` variant must be strict JSON, since it shares a file with your package manifest.
 
 ## Priority order
 
@@ -94,10 +94,10 @@ The `ignore` array suppresses checks. Each entry is matched two ways:
 }
 ```
 
-A suppressed check reports as **skipped**, exactly like any other skipped check — it is excluded from both sides of the score calculation, so it neither helps nor hurts your number.
+A suppressed check reports as **skipped**, exactly like any other skipped check; it is excluded from both sides of the score calculation, so it neither helps nor hurts your number.
 
 :::caution
-Ignore rules hide real findings. Reach for them when a check is a confirmed false positive for your project — a deliberately noindexed staging route, a Sanity Studio mount at `/studio` — not to inflate the score. Every suppressed check is one you have taken responsibility for.
+Ignore rules hide real findings. Reach for them when a check is a confirmed false positive for your project (a deliberately noindexed staging route, a Sanity Studio mount at `/studio`) not to inflate the score. Every suppressed check is one you have taken responsibility for.
 :::
 
 ## Severity overrides
@@ -115,7 +115,7 @@ The `severity` object promotes or demotes individual checks between `critical`, 
 
 - Promote a warning to **critical** when it matters more for your project than the default weighting.
 - Demote a critical to **warning** when it is real but not release-blocking.
-- Demote anything to **info** to keep it visible in the output without affecting the score. Info findings never move the number — the honest alternative to suppressing a check entirely.
+- Demote anything to **info** to keep it visible in the output without affecting the score. Info findings never move the number, which makes it the honest alternative to suppressing a check entirely.
 
 See [Scoring](/docs/scoring) for how critical and warning checks are weighted.
 
@@ -138,4 +138,4 @@ Overrides raise or lower the **warning** boundary. The stricter **critical** bou
 
 ## Errors
 
-A malformed `orino.config.json` or `.orino/config.json` — a JSON syntax error, or a field with the wrong type — stops the run immediately with a clear message and exit code `1`. Orino never silently ignores a config file it could not parse. A malformed `package.json`, by contrast, is treated as "no config" rather than a fatal error, since it is not primarily an Orino file.
+A malformed `orino.config.json` or `.orino/config.json` (a JSON syntax error, or a field with the wrong type) stops the run immediately with a clear message and exit code `1`. Orino never silently ignores a config file it could not parse. A malformed `package.json`, by contrast, is treated as "no config" rather than a fatal error, since it is not primarily an Orino file.

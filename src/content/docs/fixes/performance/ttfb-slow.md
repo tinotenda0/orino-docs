@@ -26,13 +26,13 @@ Serving pre-built HTML from a CDN edge node is the most effective TTFB fix. A CD
 Use `generateStaticParams` for static generation, or ISR with `revalidate` for pages that need periodic updates.
 
 ```tsx
-// Static generation — best TTFB
+// Static generation: best TTFB
 export async function generateStaticParams() {
   const posts = await getPosts()
   return posts.map(post => ({ slug: post.slug }))
 }
 
-// ISR — good TTFB after first visit
+// ISR: good TTFB after first visit
 export const revalidate = 3600 // regenerate at most every hour
 ```
 

@@ -49,15 +49,15 @@ import { Image } from 'astro:assets'
 />
 ```
 
-**For images in `public/`**, use a raw `<img>` with explicit dimensions. The `<Image>` component does not process files from `public/` — move the file to `src/assets/` if you want optimisation.
+**For images in `public/`**, use a raw `<img>` with explicit dimensions. The `<Image>` component does not process files from `public/`, move the file to `src/assets/` if you want optimisation.
 
 ```astro
-<!-- public/ image — raw <img> is acceptable here, but add dimensions -->
+<!-- public/ image, raw <img> is acceptable here, but add dimensions -->
 <img src="/og-image.png" alt="Open Graph" width="1200" height="630" />
 ```
 
 :::tip
-For decorative images that do not need SEO value or optimisation — tiny icons, inline SVGs, tracking pixels — a raw `<img>` is acceptable. The `<Image>` component is most valuable for hero images, article thumbnails, and anything above the fold.
+For decorative images that do not need SEO value or optimisation (tiny icons, inline SVGs, tracking pixels) a raw `<img>` is acceptable. The `<Image>` component is most valuable for hero images, article thumbnails, and anything above the fold.
 :::
 
 ## Verify the fix
