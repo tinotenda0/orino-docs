@@ -20,3 +20,7 @@ Consult these guides before working on related tasks:
 - [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
 - [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
 - [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+
+## Writing style
+
+Never use em dashes (the long dash character) anywhere in this project: UI copy, docs, messages, code comments, commit messages and PR descriptions. Use the punctuation that fits instead: a comma, colon, semicolon, brackets, or a full stop. In page titles use "|". An en dash (–) is fine only as an empty-value placeholder. Check before committing with `git grep -nP "\x{2014}"`.
