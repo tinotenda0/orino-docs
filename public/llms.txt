@@ -1,0 +1,22 @@
+# Orino Docs
+
+> Documentation for Orino, an open-source CLI and GitHub Action that audits Next.js, Astro, SvelteKit, Nuxt, Remix, React Router 7, Gatsby and plain HTML sites for SEO and GEO (generative engine optimisation) issues, from the codebase and the live URL.
+
+Install with `npx orino-cli@latest audit --url https://yoursite.com`. The npm packages are `orino-cli` and `@bynaree/orino`; the source is at https://github.com/tinotenda0/orino.
+
+## Docs
+
+- [Quick Start](https://docs.orino.app/docs/quick-start/): run a first audit in under two minutes
+- [CLI Reference](https://docs.orino.app/docs/cli-reference/): every command, flag and option, including baselines and `orino fix`
+- [Configuration](https://docs.orino.app/docs/configuration/): `orino.config.json`, and suppressing false positives
+- [Frameworks](https://docs.orino.app/docs/frameworks/): which frameworks are detected and what is checked for each
+- [Scoring](https://docs.orino.app/docs/scoring/): how the SEO score is calculated
+- [PageSpeed Insights Setup](https://docs.orino.app/docs/psi-setup/): a free API key for the performance checks
+
+## Fixes
+
+Every check has a fix page at `https://docs.orino.app/fixes/<category>/<check-id>/`, explaining what the check catches and how to fix it. Categories: architecture, crawlability, geo-readiness, metadata, on-page, performance, structured-data.
+
+## Optional
+
+- [Changelog: v0.5.0](https://docs.orino.app/changelog/v0-5-0/): Remix, React Router 7 and Gatsby support, hreflang validation, Product and LocalBusiness rich-result checks

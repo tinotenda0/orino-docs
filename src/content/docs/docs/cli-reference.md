@@ -30,7 +30,7 @@ Runs a full SEO and GEO audit against a project directory, a live URL, or both. 
 | `--report-pdf [path]` | string | `./orino-report.pdf` | Export PDF report |
 | `--sarif [path]` | string | `./orino.sarif` | Write SARIF 2.1.0 for GitHub Code Scanning |
 
-Valid `--framework` values: `nextjs-app-router`, `nextjs-pages-router`, `astro`, `sveltekit`, `nuxt`, `html`.
+Valid `--framework` values: `nextjs-app-router`, `nextjs-pages-router`, `astro`, `sveltekit`, `nuxt`, `remix`, `gatsby`, `html`.
 
 :::note
 For `--report-txt`, `--report-md`, and `--report-pdf`, the Default column shows the output path used when no path argument is provided. All three flags are inactive by default.
@@ -64,6 +64,8 @@ What gets created, by framework:
 | Next.js (Pages Router) | `public/robots.txt` | `public/sitemap.xml` | `public/llms.txt` |
 | Astro | `public/robots.txt` | `public/sitemap.xml` | `public/llms.txt` |
 | Nuxt | `public/robots.txt` | `public/sitemap.xml` | `public/llms.txt` |
+| Remix / React Router 7 | `public/robots.txt` | `public/sitemap.xml` | `public/llms.txt` |
+| Gatsby | `static/robots.txt` | `static/sitemap.xml` | `static/llms.txt` |
 | SvelteKit | `static/robots.txt` | `static/sitemap.xml` | `static/llms.txt` |
 | HTML | `robots.txt` | `sitemap.xml` | `llms.txt` |
 
