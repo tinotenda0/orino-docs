@@ -85,6 +85,6 @@ Re-run `orino audit`. The `schema-duplicate-type` check should pass. You can als
 
 ## Related fixes
 
-- [JSON-LD invalid](./schema-invalid-json)
-- [Organization schema missing](./schema-organization-missing)
-- [Organization schema incomplete](./schema-organization-incomplete)
+- [JSON-LD invalid](/fixes/structured-data/schema-invalid-json)
+- [Organization schema missing](/fixes/structured-data/schema-organization-missing)
+- [Organization schema incomplete](/fixes/structured-data/schema-organization-incomplete)

@@ -53,7 +53,7 @@ The "Images missing explicit dimensions" check should pass. You can confirm in C
 
 ## Related fixes
 
-- [CLS too high](./cls-too-high)
-- [Next.js images missing dimensions](./nextjs-image-missing-dimensions)
-- [Astro images missing dimensions](./astro-image-missing-dimensions)
-- [Nuxt images missing dimensions](./nuxt-image-missing-dimensions)
+- [CLS too high](/fixes/performance/cls-too-high)
+- [Next.js images missing dimensions](/fixes/performance/nextjs-image-missing-dimensions)
+- [Astro images missing dimensions](/fixes/performance/astro-image-missing-dimensions)
+- [Nuxt images missing dimensions](/fixes/performance/nuxt-image-missing-dimensions)

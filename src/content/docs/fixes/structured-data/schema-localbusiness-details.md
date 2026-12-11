@@ -33,4 +33,4 @@ This is reported as **Info** and doesn't affect your score.
 
 ## Related fixes
 
-- [schema-localbusiness-incomplete](./schema-localbusiness-incomplete)
+- [schema-localbusiness-incomplete](/fixes/structured-data/schema-localbusiness-incomplete)

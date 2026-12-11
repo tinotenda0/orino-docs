@@ -44,7 +44,7 @@ No result means Applebot-Extended falls back to your wildcard rules. `Disallow: 
 
 ## Related fixes
 
-- [claudebot-blocked](./claudebot-blocked)
-- [claude-searchbot-blocked](./claude-searchbot-blocked)
-- [google-extended-blocked](./google-extended-blocked)
-- [llms-txt-missing](./llms-txt-missing)
+- [claudebot-blocked](/fixes/geo-readiness/claudebot-blocked)
+- [claude-searchbot-blocked](/fixes/geo-readiness/claude-searchbot-blocked)
+- [google-extended-blocked](/fixes/geo-readiness/google-extended-blocked)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)

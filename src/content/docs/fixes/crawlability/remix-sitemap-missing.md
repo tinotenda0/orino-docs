@@ -31,4 +31,4 @@ For a quick start, `npx orino-cli fix --url https://example.com` writes a static
 
 ## Related fixes
 
-- [remix-robots-missing](./remix-robots-missing)
+- [remix-robots-missing](/fixes/crawlability/remix-robots-missing)

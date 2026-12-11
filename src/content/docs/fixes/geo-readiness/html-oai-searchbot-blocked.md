@@ -46,7 +46,7 @@ No output means OAI-SearchBot falls back to your wildcard rules. `Disallow: /` m
 
 ## Related fixes
 
-- [html-gptbot-blocked](./html-gptbot-blocked)
-- [html-perplexitybot-blocked](./html-perplexitybot-blocked)
-- [html-claudebot-blocked](./html-claudebot-blocked)
-- [llms-txt-missing](./llms-txt-missing)
+- [html-gptbot-blocked](/fixes/geo-readiness/html-gptbot-blocked)
+- [html-perplexitybot-blocked](/fixes/geo-readiness/html-perplexitybot-blocked)
+- [html-claudebot-blocked](/fixes/geo-readiness/html-claudebot-blocked)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)

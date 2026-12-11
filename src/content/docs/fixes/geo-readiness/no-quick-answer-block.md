@@ -55,6 +55,6 @@ That output is roughly what AI crawlers extract from the top of your page.
 
 ## Related fixes
 
-- [csr-only-rendering](./csr-only-rendering)
-- [faqpage-missing-geo-impact](./faqpage-missing-geo-impact)
-- [llms-txt-missing](./llms-txt-missing)
+- [csr-only-rendering](/fixes/geo-readiness/csr-only-rendering)
+- [faqpage-missing-geo-impact](/fixes/geo-readiness/faqpage-missing-geo-impact)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)

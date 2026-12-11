@@ -85,7 +85,7 @@ Fix:
 ```
 
 :::tip
-Use `JSON.stringify()` to generate the JSON from a JavaScript object rather than writing JSON by hand. This eliminates all syntax errors at the source. See any of the framework examples in [Organization schema missing](./schema-organization-missing) for how to do this.
+Use `JSON.stringify()` to generate the JSON from a JavaScript object rather than writing JSON by hand. This eliminates all syntax errors at the source. See any of the framework examples in [Organization schema missing](/fixes/structured-data/schema-organization-missing) for how to do this.
 :::
 
 :::danger
@@ -98,6 +98,6 @@ Re-run `orino audit`. The `schema-invalid-json` check should pass. You can also 
 
 ## Related fixes
 
-- [Duplicate schema blocks found](./schema-duplicate-type)
-- [Organization schema missing](./schema-organization-missing)
-- [Organization schema incomplete](./schema-organization-incomplete)
+- [Duplicate schema blocks found](/fixes/structured-data/schema-duplicate-type)
+- [Organization schema missing](/fixes/structured-data/schema-organization-missing)
+- [Organization schema incomplete](/fixes/structured-data/schema-organization-incomplete)

@@ -81,6 +81,6 @@ The "Raw `<img>` tags" check should pass. In the built output, `<enhanced:img>` 
 
 ## Related fixes
 
-- [SvelteKit images missing dimensions](./sveltekit-image-missing-dimensions)
-- [CLS too high](./cls-too-high)
-- [LCP too slow](./lcp-too-slow)
+- [SvelteKit images missing dimensions](/fixes/performance/sveltekit-image-missing-dimensions)
+- [CLS too high](/fixes/performance/cls-too-high)
+- [LCP too slow](/fixes/performance/lcp-too-slow)

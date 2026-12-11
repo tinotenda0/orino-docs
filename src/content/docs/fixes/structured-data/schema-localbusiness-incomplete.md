@@ -32,5 +32,5 @@ Use the most specific subtype that fits your business. Schema.org lists them und
 
 ## Related fixes
 
-- [schema-localbusiness-details](./schema-localbusiness-details)
-- [schema-organization-missing](./schema-organization-missing)
+- [schema-localbusiness-details](/fixes/structured-data/schema-localbusiness-details)
+- [schema-organization-missing](/fixes/structured-data/schema-organization-missing)

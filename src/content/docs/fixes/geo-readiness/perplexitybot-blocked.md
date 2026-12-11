@@ -41,7 +41,7 @@ No result means PerplexityBot falls back to your wildcard rules. `Disallow: /` m
 
 ## Related fixes
 
-- [gptbot-blocked](./gptbot-blocked)
-- [oai-searchbot-blocked](./oai-searchbot-blocked)
-- [claudebot-blocked](./claudebot-blocked)
-- [llms-txt-missing](./llms-txt-missing)
+- [gptbot-blocked](/fixes/geo-readiness/gptbot-blocked)
+- [oai-searchbot-blocked](/fixes/geo-readiness/oai-searchbot-blocked)
+- [claudebot-blocked](/fixes/geo-readiness/claudebot-blocked)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)

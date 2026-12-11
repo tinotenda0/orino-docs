@@ -12,7 +12,7 @@ sidebar:
 Your `robots.txt` has `Disallow: /` under `User-agent: GPTBot`. This tells OpenAI's crawler to leave your site entirely, which keeps your content out of OpenAI's training corpus and knowledge systems.
 
 :::note
-GPTBot is OpenAI's training crawler, not ChatGPT's real-time search crawler. Blocking GPTBot does not prevent ChatGPT from citing your site via web search. That is controlled by a separate bot, OAI-SearchBot. See [oai-searchbot-blocked](./oai-searchbot-blocked) if that is also blocked.
+GPTBot is OpenAI's training crawler, not ChatGPT's real-time search crawler. Blocking GPTBot does not prevent ChatGPT from citing your site via web search. That is controlled by a separate bot, OAI-SearchBot. See [oai-searchbot-blocked](/fixes/geo-readiness/oai-searchbot-blocked) if that is also blocked.
 :::
 
 ## How to fix it
@@ -49,7 +49,7 @@ If the command returns nothing, GPTBot has no specific rule and falls back to yo
 
 ## Related fixes
 
-- [oai-searchbot-blocked](./oai-searchbot-blocked)
-- [perplexitybot-blocked](./perplexitybot-blocked)
-- [claudebot-blocked](./claudebot-blocked)
-- [llms-txt-missing](./llms-txt-missing)
+- [oai-searchbot-blocked](/fixes/geo-readiness/oai-searchbot-blocked)
+- [perplexitybot-blocked](/fixes/geo-readiness/perplexitybot-blocked)
+- [claudebot-blocked](/fixes/geo-readiness/claudebot-blocked)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)

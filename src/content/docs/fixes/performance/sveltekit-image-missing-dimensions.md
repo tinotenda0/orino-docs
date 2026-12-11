@@ -85,6 +85,6 @@ The "Images missing explicit dimensions" check should pass. In the built HTML, `
 
 ## Related fixes
 
-- [Raw `<img>` tags: SvelteKit](./sveltekit-raw-img-tags)
-- [CLS too high](./cls-too-high)
-- [LCP too slow](./lcp-too-slow)
+- [Raw `<img>` tags: SvelteKit](/fixes/performance/sveltekit-raw-img-tags)
+- [CLS too high](/fixes/performance/cls-too-high)
+- [LCP too slow](/fixes/performance/lcp-too-slow)

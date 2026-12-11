@@ -40,5 +40,5 @@ export const metadata = {
 
 ## Related fixes
 
-- [hreflang-missing-self](./hreflang-missing-self)
-- [hreflang-no-return-link](./hreflang-no-return-link)
+- [hreflang-missing-self](/fixes/metadata/hreflang-missing-self)
+- [hreflang-no-return-link](/fixes/metadata/hreflang-no-return-link)

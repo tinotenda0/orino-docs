@@ -48,6 +48,6 @@ Re-run `orino audit`. The `schema-same-as-missing` check should pass. You can al
 
 ## Related fixes
 
-- [Organization schema missing](./schema-organization-missing)
-- [Organization schema incomplete](./schema-organization-incomplete)
-- [FAQPage schema missing on informational pages](./schema-faqpage-missing)
+- [Organization schema missing](/fixes/structured-data/schema-organization-missing)
+- [Organization schema incomplete](/fixes/structured-data/schema-organization-incomplete)
+- [FAQPage schema missing on informational pages](/fixes/structured-data/schema-faqpage-missing)

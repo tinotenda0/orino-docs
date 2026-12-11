@@ -15,7 +15,7 @@ This score comes from PageSpeed Insights, measured on mobile conditions.
 
 ## How to fix it
 
-The most common cause is images without explicit `width` and `height` attributes. Without them, the browser cannot reserve space before the image loads and surrounding content shifts down when the image arrives. Fix that first, see [images missing explicit dimensions](./image-missing-dimensions) for the steps.
+The most common cause is images without explicit `width` and `height` attributes. Without them, the browser cannot reserve space before the image loads and surrounding content shifts down when the image arrives. Fix that first, see [images missing explicit dimensions](/fixes/performance/image-missing-dimensions) for the steps.
 
 Other causes, in order of frequency:
 
@@ -55,6 +55,6 @@ A CLS score of ≤0.1 passes. If you want to diagnose which elements are shiftin
 
 ## Related fixes
 
-- [Images missing explicit dimensions](./image-missing-dimensions)
-- [LCP too slow](./lcp-too-slow)
-- [TTFB slow](./ttfb-slow)
+- [Images missing explicit dimensions](/fixes/performance/image-missing-dimensions)
+- [LCP too slow](/fixes/performance/lcp-too-slow)
+- [TTFB slow](/fixes/performance/ttfb-slow)

@@ -23,4 +23,4 @@ Add one more alternate to every page in the set:
 
 ## Related fixes
 
-- [hreflang-missing-self](./hreflang-missing-self)
+- [hreflang-missing-self](/fixes/metadata/hreflang-missing-self)

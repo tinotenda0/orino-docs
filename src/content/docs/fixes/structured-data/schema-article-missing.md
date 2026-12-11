@@ -177,7 +177,7 @@ Re-run `orino audit` and check the structured-data section. The `schema-article-
 
 ## Related fixes
 
-- [Article schema missing dateModified](./schema-article-no-datemodified)
-- [FAQPage schema missing on informational pages](./schema-faqpage-missing)
-- [Organization schema missing](./schema-organization-missing)
-- [BreadcrumbList missing on deep pages](./schema-breadcrumb-missing)
+- [Article schema missing dateModified](/fixes/structured-data/schema-article-no-datemodified)
+- [FAQPage schema missing on informational pages](/fixes/structured-data/schema-faqpage-missing)
+- [Organization schema missing](/fixes/structured-data/schema-organization-missing)
+- [BreadcrumbList missing on deep pages](/fixes/structured-data/schema-breadcrumb-missing)

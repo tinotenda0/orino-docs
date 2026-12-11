@@ -43,5 +43,5 @@ The first line should be your `# Site name` heading. Re-run `orino audit` to con
 
 ## Related fixes
 
-- [llms-txt-missing](./llms-txt-missing)
-- [faqpage-missing-geo-impact](./faqpage-missing-geo-impact)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)
+- [faqpage-missing-geo-impact](/fixes/geo-readiness/faqpage-missing-geo-impact)

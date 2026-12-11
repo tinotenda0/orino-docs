@@ -95,6 +95,6 @@ You can also check TTFB from your browser: in DevTools Network panel, click on t
 
 ## Related fixes
 
-- [LCP too slow](./lcp-too-slow)
-- [LCP image lazy-loaded](./lcp-image-lazy-loaded)
-- [CLS too high](./cls-too-high)
+- [LCP too slow](/fixes/performance/lcp-too-slow)
+- [LCP image lazy-loaded](/fixes/performance/lcp-image-lazy-loaded)
+- [CLS too high](/fixes/performance/cls-too-high)

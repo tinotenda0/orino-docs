@@ -21,12 +21,12 @@ LCP is the end result of several compounding delays. Work through them in this o
 
 If the LCP element is an image, it should have `fetchpriority="high"` and no `loading="lazy"`. These two issues have their own fix pages:
 
-- [Hero image lazy-loaded](./lcp-image-lazy-loaded)
-- [Hero image missing fetchpriority](./lcp-image-no-fetchpriority)
+- [Hero image lazy-loaded](/fixes/performance/lcp-image-lazy-loaded)
+- [Hero image missing fetchpriority](/fixes/performance/lcp-image-no-fetchpriority)
 
 **2. Reduce TTFB**
 
-LCP cannot start until the HTML arrives. If TTFB is above 600ms, fix that first; it compresses every other metric. See [TTFB slow](./ttfb-slow).
+LCP cannot start until the HTML arrives. If TTFB is above 600ms, fix that first; it compresses every other metric. See [TTFB slow](/fixes/performance/ttfb-slow).
 
 **3. Serve modern image formats**
 
@@ -65,7 +65,7 @@ Or run a Lighthouse report on mobile. The LCP element is identified in the repor
 
 ## Related fixes
 
-- [Hero image lazy-loaded](./lcp-image-lazy-loaded)
-- [Hero image missing fetchpriority](./lcp-image-no-fetchpriority)
-- [TTFB slow](./ttfb-slow)
-- [CLS too high](./cls-too-high)
+- [Hero image lazy-loaded](/fixes/performance/lcp-image-lazy-loaded)
+- [Hero image missing fetchpriority](/fixes/performance/lcp-image-no-fetchpriority)
+- [TTFB slow](/fixes/performance/ttfb-slow)
+- [CLS too high](/fixes/performance/cls-too-high)

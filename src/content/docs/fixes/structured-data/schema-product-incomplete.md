@@ -40,4 +40,4 @@ Validate the result with Google's [Rich Results Test](https://search.google.com/
 
 ## Related fixes
 
-- [schema-product-missing](./schema-product-missing)
+- [schema-product-missing](/fixes/structured-data/schema-product-missing)

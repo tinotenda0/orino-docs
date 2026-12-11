@@ -64,5 +64,5 @@ Orino reads INP from Chrome User Experience Report (CrUX) field data returned by
 
 ## Related fixes
 
-- [LCP too slow](./lcp-too-slow)
-- [TTFB slow](./ttfb-slow)
+- [LCP too slow](/fixes/performance/lcp-too-slow)
+- [TTFB slow](/fixes/performance/ttfb-slow)
