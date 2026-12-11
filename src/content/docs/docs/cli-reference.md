@@ -69,7 +69,7 @@ What gets created, by framework:
 | SvelteKit | `static/robots.txt` | `static/sitemap.xml` | `static/llms.txt` |
 | HTML | `robots.txt` | `sitemap.xml` | `llms.txt` |
 
-Sitemaps list your **static** routes only. Dynamic routes such as `/blog/[slug]` can't be known from the file system, so add those by hand (in `sitemap.ts`, fetch the slugs). A sitemap needs absolute URLs, so it is skipped when no site URL is known from `--url`, your config, or your environment. The generated `llms.txt` has a placeholder summary line: replace it before deploying.
+Sitemaps list your **static** routes only. Dynamic routes such as `/blog/[slug]` can't be known from the file system, so add those by hand (in `sitemap.ts`, fetch the slugs). A sitemap needs absolute URLs, so it is skipped when no site URL is known from `--url`, your config, your environment, or (for Astro) `site` in `astro.config`. On Astro sites using Starlight or `@astrojs/sitemap`, the robots file points at `sitemap-index.xml`, which those integrations generate, and `llms.txt` lists your Starlight docs pages with their titles and descriptions. The generated `llms.txt` has a placeholder summary line: replace it before deploying.
 
 The URL is only used to write links. `orino fix` doesn't fetch anything and works offline.
 
