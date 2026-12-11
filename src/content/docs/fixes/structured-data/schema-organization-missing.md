@@ -202,7 +202,7 @@ Re-run `orino audit`. The `schema-organization-missing` check should pass. You c
 
 ## Related fixes
 
-- [Organization schema incomplete](./schema-organization-incomplete)
-- [Organization schema missing sameAs links](./schema-same-as-missing)
-- [Article schema missing on blog posts](./schema-article-missing)
-- [BreadcrumbList missing on deep pages](./schema-breadcrumb-missing)
+- [Organization schema incomplete](/fixes/structured-data/schema-organization-incomplete)
+- [Organization schema missing sameAs links](/fixes/structured-data/schema-same-as-missing)
+- [Article schema missing on blog posts](/fixes/structured-data/schema-article-missing)
+- [BreadcrumbList missing on deep pages](/fixes/structured-data/schema-breadcrumb-missing)

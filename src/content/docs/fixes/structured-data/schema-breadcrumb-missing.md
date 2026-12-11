@@ -77,7 +77,7 @@ export default async function BlogPost({ params }: { params: { slug: string } })
 }
 ```
 
-The injection pattern is the same for all frameworks. Refer to [Article schema missing on blog posts](./schema-article-missing) for Astro, SvelteKit, Nuxt, and Pages Router examples.
+The injection pattern is the same for all frameworks. Refer to [Article schema missing on blog posts](/fixes/structured-data/schema-article-missing) for Astro, SvelteKit, Nuxt, and Pages Router examples.
 
 ## Verify the fix
 
@@ -85,6 +85,6 @@ Paste the deep page URL into [Google's Rich Results Test](https://search.google.
 
 ## Related fixes
 
-- [Article schema missing on blog posts](./schema-article-missing)
-- [Organization schema missing](./schema-organization-missing)
-- [Duplicate schema blocks found](./schema-duplicate-type)
+- [Article schema missing on blog posts](/fixes/structured-data/schema-article-missing)
+- [Organization schema missing](/fixes/structured-data/schema-organization-missing)
+- [Duplicate schema blocks found](/fixes/structured-data/schema-duplicate-type)

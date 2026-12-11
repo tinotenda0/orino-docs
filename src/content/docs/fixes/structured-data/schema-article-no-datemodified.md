@@ -47,6 +47,6 @@ Re-run `orino audit`. The `schema-article-no-datemodified` check should pass. Yo
 
 ## Related fixes
 
-- [Article schema missing on blog posts](./schema-article-missing)
-- [FAQPage schema missing on informational pages](./schema-faqpage-missing)
-- [Organization schema missing](./schema-organization-missing)
+- [Article schema missing on blog posts](/fixes/structured-data/schema-article-missing)
+- [FAQPage schema missing on informational pages](/fixes/structured-data/schema-faqpage-missing)
+- [Organization schema missing](/fixes/structured-data/schema-organization-missing)

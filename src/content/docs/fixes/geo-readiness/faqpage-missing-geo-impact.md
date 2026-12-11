@@ -177,6 +177,6 @@ A result of `1` or more confirms the schema is present. Re-run `orino audit` to 
 
 ## Related fixes
 
-- [llms-txt-missing](./llms-txt-missing)
-- [no-quick-answer-block](./no-quick-answer-block)
-- [csr-only-rendering](./csr-only-rendering)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)
+- [no-quick-answer-block](/fixes/geo-readiness/no-quick-answer-block)
+- [csr-only-rendering](/fixes/geo-readiness/csr-only-rendering)

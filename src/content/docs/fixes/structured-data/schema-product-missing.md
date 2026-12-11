@@ -38,4 +38,4 @@ Most e-commerce platforms (Shopify, WooCommerce) emit this for you. If yours doe
 
 ## Related fixes
 
-- [schema-product-incomplete](./schema-product-incomplete)
+- [schema-product-incomplete](/fixes/structured-data/schema-product-incomplete)

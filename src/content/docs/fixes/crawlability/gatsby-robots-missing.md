@@ -29,5 +29,5 @@ module.exports = {
 
 ## Related fixes
 
-- [gatsby-sitemap-missing](./gatsby-sitemap-missing)
-- [gatsby-site-url-missing](../metadata/gatsby-site-url-missing)
+- [gatsby-sitemap-missing](/fixes/crawlability/gatsby-sitemap-missing)
+- [gatsby-site-url-missing](/fixes/metadata/gatsby-site-url-missing)

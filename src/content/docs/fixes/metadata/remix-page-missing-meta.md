@@ -29,4 +29,4 @@ For dynamic routes, read the loader data inside `meta` to build a page-specific 
 
 ## Related fixes
 
-- [remix-root-missing-meta](./remix-root-missing-meta)
+- [remix-root-missing-meta](/fixes/metadata/remix-root-missing-meta)

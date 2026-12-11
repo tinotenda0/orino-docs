@@ -84,6 +84,6 @@ The "Raw `<img>` tags" check should pass. In the browser, inspect the rendered i
 
 ## Related fixes
 
-- [Next.js images missing dimensions](./nextjs-image-missing-dimensions)
-- [Hero image lazy-loaded](./lcp-image-lazy-loaded)
-- [CLS too high](./cls-too-high)
+- [Next.js images missing dimensions](/fixes/performance/nextjs-image-missing-dimensions)
+- [Hero image lazy-loaded](/fixes/performance/lcp-image-lazy-loaded)
+- [CLS too high](/fixes/performance/cls-too-high)

@@ -25,5 +25,5 @@ The simplest way to stay correct is to render the **same** list of alternates on
 
 ## Related fixes
 
-- [hreflang-no-return-link](./hreflang-no-return-link)
-- [hreflang-missing-x-default](./hreflang-missing-x-default)
+- [hreflang-no-return-link](/fixes/metadata/hreflang-no-return-link)
+- [hreflang-missing-x-default](/fixes/metadata/hreflang-missing-x-default)

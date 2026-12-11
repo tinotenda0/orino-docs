@@ -42,7 +42,7 @@ No output means ClaudeBot falls back to your wildcard rules. `Disallow: /` means
 
 ## Related fixes
 
-- [html-gptbot-blocked](./html-gptbot-blocked)
-- [html-oai-searchbot-blocked](./html-oai-searchbot-blocked)
-- [html-perplexitybot-blocked](./html-perplexitybot-blocked)
-- [llms-txt-missing](./llms-txt-missing)
+- [html-gptbot-blocked](/fixes/geo-readiness/html-gptbot-blocked)
+- [html-oai-searchbot-blocked](/fixes/geo-readiness/html-oai-searchbot-blocked)
+- [html-perplexitybot-blocked](/fixes/geo-readiness/html-perplexitybot-blocked)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)

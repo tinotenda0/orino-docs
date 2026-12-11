@@ -26,5 +26,5 @@ In Next.js, set `metadataBase` in the root layout so relative paths in `alternat
 
 ## Related fixes
 
-- [hreflang-invalid-code](./hreflang-invalid-code)
-- [hreflang-missing-self](./hreflang-missing-self)
+- [hreflang-invalid-code](/fixes/metadata/hreflang-invalid-code)
+- [hreflang-missing-self](/fixes/metadata/hreflang-missing-self)

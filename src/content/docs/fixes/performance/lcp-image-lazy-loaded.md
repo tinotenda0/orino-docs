@@ -84,6 +84,6 @@ You can also confirm in Chrome DevTools. In the Network panel, the LCP image sho
 
 ## Related fixes
 
-- [Hero image missing fetchpriority](./lcp-image-no-fetchpriority)
-- [LCP too slow](./lcp-too-slow)
-- [Raw `<img>` tags: Next.js](./nextjs-raw-img-tags)
+- [Hero image missing fetchpriority](/fixes/performance/lcp-image-no-fetchpriority)
+- [LCP too slow](/fixes/performance/lcp-too-slow)
+- [Raw `<img>` tags: Next.js](/fixes/performance/nextjs-raw-img-tags)

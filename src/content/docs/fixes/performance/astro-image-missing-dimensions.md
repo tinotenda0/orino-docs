@@ -81,6 +81,6 @@ The "Images missing explicit dimensions" check should pass. To confirm, inspect 
 
 ## Related fixes
 
-- [Raw `<img>` tags: Astro](./astro-raw-img-tags)
-- [CLS too high](./cls-too-high)
-- [LCP too slow](./lcp-too-slow)
+- [Raw `<img>` tags: Astro](/fixes/performance/astro-raw-img-tags)
+- [CLS too high](/fixes/performance/cls-too-high)
+- [LCP too slow](/fixes/performance/lcp-too-slow)

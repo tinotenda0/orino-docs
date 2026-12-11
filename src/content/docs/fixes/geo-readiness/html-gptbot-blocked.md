@@ -14,7 +14,7 @@ Orino found `Disallow: /` under `User-agent: GPTBot` in your project's `robots.t
 This check runs during disk-only audits, when Orino scans a plain HTML project without fetching a live URL. It reads the `robots.txt` file directly from your project directory.
 
 :::note
-GPTBot is OpenAI's training crawler. Blocking it keeps your content out of OpenAI's training data but does not prevent ChatGPT from citing you via real-time web search. That is controlled by OAI-SearchBot. See [html-oai-searchbot-blocked](./html-oai-searchbot-blocked) if that is also blocked.
+GPTBot is OpenAI's training crawler. Blocking it keeps your content out of OpenAI's training data but does not prevent ChatGPT from citing you via real-time web search. That is controlled by OAI-SearchBot. See [html-oai-searchbot-blocked](/fixes/geo-readiness/html-oai-searchbot-blocked) if that is also blocked.
 :::
 
 ## How to fix it
@@ -46,7 +46,7 @@ No output means GPTBot has no specific rule and falls back to your wildcard rule
 
 ## Related fixes
 
-- [html-oai-searchbot-blocked](./html-oai-searchbot-blocked)
-- [html-perplexitybot-blocked](./html-perplexitybot-blocked)
-- [html-claudebot-blocked](./html-claudebot-blocked)
-- [llms-txt-missing](./llms-txt-missing)
+- [html-oai-searchbot-blocked](/fixes/geo-readiness/html-oai-searchbot-blocked)
+- [html-perplexitybot-blocked](/fixes/geo-readiness/html-perplexitybot-blocked)
+- [html-claudebot-blocked](/fixes/geo-readiness/html-claudebot-blocked)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)

@@ -39,4 +39,4 @@ export default function App() {
 
 ## Related fixes
 
-- [remix-page-missing-meta](./remix-page-missing-meta)
+- [remix-page-missing-meta](/fixes/metadata/remix-page-missing-meta)

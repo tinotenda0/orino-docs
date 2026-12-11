@@ -103,6 +103,6 @@ You should see `<p>` tags containing real text. If the output is empty, the page
 
 ## Related fixes
 
-- [no-quick-answer-block](./no-quick-answer-block)
-- [faqpage-missing-geo-impact](./faqpage-missing-geo-impact)
-- [llms-txt-missing](./llms-txt-missing)
+- [no-quick-answer-block](/fixes/geo-readiness/no-quick-answer-block)
+- [faqpage-missing-geo-impact](/fixes/geo-readiness/faqpage-missing-geo-impact)
+- [llms-txt-missing](/fixes/geo-readiness/llms-txt-missing)

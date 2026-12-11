@@ -27,5 +27,5 @@ Generating the list from one shared config (a locales array, or Next.js `alterna
 
 ## Related fixes
 
-- [hreflang-missing-self](./hreflang-missing-self)
-- [hreflang-invalid-code](./hreflang-invalid-code)
+- [hreflang-missing-self](/fixes/metadata/hreflang-missing-self)
+- [hreflang-invalid-code](/fixes/metadata/hreflang-invalid-code)

@@ -65,7 +65,7 @@ If you have raw `<img>` tags in your Next.js project, the better fix is to migra
 <img src="/images/team.jpg" alt="Team photo" width={800} height={500} />
 ```
 
-See [raw `<img>` tags in Next.js](./nextjs-raw-img-tags) for the full migration guide.
+See [raw `<img>` tags in Next.js](/fixes/performance/nextjs-raw-img-tags) for the full migration guide.
 
 :::note
 When using a static import with `<Image>`, the TypeScript types and runtime both validate that dimensions are available. This is the safest approach because it fails at build time if the image file is missing rather than silently shipping broken markup.
@@ -83,6 +83,6 @@ The "Images missing explicit dimensions" check should pass. In the browser, insp
 
 ## Related fixes
 
-- [Raw `<img>` tags: Next.js](./nextjs-raw-img-tags)
-- [Hero image lazy-loaded](./lcp-image-lazy-loaded)
-- [CLS too high](./cls-too-high)
+- [Raw `<img>` tags: Next.js](/fixes/performance/nextjs-raw-img-tags)
+- [Hero image lazy-loaded](/fixes/performance/lcp-image-lazy-loaded)
+- [CLS too high](/fixes/performance/cls-too-high)

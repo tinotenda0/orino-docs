@@ -33,4 +33,4 @@ export const loader = () =>
 
 ## Related fixes
 
-- [remix-sitemap-missing](./remix-sitemap-missing)
+- [remix-sitemap-missing](/fixes/crawlability/remix-sitemap-missing)

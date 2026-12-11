@@ -44,7 +44,7 @@ Re-run `orino audit`. The `schema-organization-incomplete` check should pass. Al
 
 ## Related fixes
 
-- [Organization schema missing](./schema-organization-missing)
-- [Organization schema missing sameAs links](./schema-same-as-missing)
-- [JSON-LD invalid](./schema-invalid-json)
-- [Duplicate schema blocks found](./schema-duplicate-type)
+- [Organization schema missing](/fixes/structured-data/schema-organization-missing)
+- [Organization schema missing sameAs links](/fixes/structured-data/schema-same-as-missing)
+- [JSON-LD invalid](/fixes/structured-data/schema-invalid-json)
+- [Duplicate schema blocks found](/fixes/structured-data/schema-duplicate-type)

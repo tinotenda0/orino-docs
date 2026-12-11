@@ -232,6 +232,6 @@ Paste the FAQ or guide page URL into [Google's Rich Results Test](https://search
 
 ## Related fixes
 
-- [Article schema missing on blog posts](./schema-article-missing)
-- [Organization schema missing](./schema-organization-missing)
-- [Organization schema missing sameAs links](./schema-same-as-missing)
+- [Article schema missing on blog posts](/fixes/structured-data/schema-article-missing)
+- [Organization schema missing](/fixes/structured-data/schema-organization-missing)
+- [Organization schema missing sameAs links](/fixes/structured-data/schema-same-as-missing)

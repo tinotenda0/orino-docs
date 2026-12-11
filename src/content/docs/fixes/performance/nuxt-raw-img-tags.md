@@ -77,6 +77,6 @@ The "Raw `<img>` tags" check should pass. In the rendered HTML, `<NuxtImg>` outp
 
 ## Related fixes
 
-- [Nuxt images missing dimensions](./nuxt-image-missing-dimensions)
-- [CLS too high](./cls-too-high)
-- [LCP too slow](./lcp-too-slow)
+- [Nuxt images missing dimensions](/fixes/performance/nuxt-image-missing-dimensions)
+- [CLS too high](/fixes/performance/cls-too-high)
+- [LCP too slow](/fixes/performance/lcp-too-slow)

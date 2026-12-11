@@ -58,6 +58,6 @@ The "Images missing explicit dimensions" check should pass. To confirm CLS is re
 
 ## Related fixes
 
-- [CLS too high](./cls-too-high)
-- [Images missing explicit dimensions](./image-missing-dimensions)
-- [LCP too slow](./lcp-too-slow)
+- [CLS too high](/fixes/performance/cls-too-high)
+- [Images missing explicit dimensions](/fixes/performance/image-missing-dimensions)
+- [LCP too slow](/fixes/performance/lcp-too-slow)

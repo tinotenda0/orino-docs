@@ -72,6 +72,6 @@ The "Raw `<img>` tags" check should pass. You can also inspect the built HTML: o
 
 ## Related fixes
 
-- [Astro images missing dimensions](./astro-image-missing-dimensions)
-- [CLS too high](./cls-too-high)
-- [LCP too slow](./lcp-too-slow)
+- [Astro images missing dimensions](/fixes/performance/astro-image-missing-dimensions)
+- [CLS too high](/fixes/performance/cls-too-high)
+- [LCP too slow](/fixes/performance/lcp-too-slow)

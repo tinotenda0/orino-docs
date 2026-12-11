@@ -62,11 +62,11 @@ You should see your Markdown content returned. A `404` or empty response means t
 If the response is an HTML page (`<!DOCTYPE html>…`), your host is serving the app shell for every path. This is common with single-page apps that use a catch-all rewrite. Orino treats that as missing because AI systems will ignore it. Make sure the static file is matched before the rewrite: in Vercel, Netlify and Cloudflare Pages, files in the output directory take priority automatically, so check that `llms.txt` actually ends up in the build output.
 :::
 
-Once it's served, Orino also checks the file's structure. See [llms-txt-format](./llms-txt-format).
+Once it's served, Orino also checks the file's structure. See [llms-txt-format](/fixes/geo-readiness/llms-txt-format).
 
 ## Related fixes
 
-- [faqpage-missing-geo-impact](./faqpage-missing-geo-impact)
-- [no-quick-answer-block](./no-quick-answer-block)
-- [gptbot-blocked](./gptbot-blocked)
-- [csr-only-rendering](./csr-only-rendering)
+- [faqpage-missing-geo-impact](/fixes/geo-readiness/faqpage-missing-geo-impact)
+- [no-quick-answer-block](/fixes/geo-readiness/no-quick-answer-block)
+- [gptbot-blocked](/fixes/geo-readiness/gptbot-blocked)
+- [csr-only-rendering](/fixes/geo-readiness/csr-only-rendering)

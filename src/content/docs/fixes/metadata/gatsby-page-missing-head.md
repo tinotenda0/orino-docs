@@ -32,4 +32,4 @@ If your starter ships a `Seo` component, render it from `Head`: `export const He
 
 ## Related fixes
 
-- [gatsby-site-url-missing](./gatsby-site-url-missing)
+- [gatsby-site-url-missing](/fixes/metadata/gatsby-site-url-missing)
